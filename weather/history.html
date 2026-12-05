@@ -147,8 +147,8 @@ mainChart.setOption({
 		},
 	},
 });
-const today = new Date();
-for (let date = new Date('2026-03-01'); date < today; date.setDate(date.getDate() + 1)) {
+const endDate = new Date();
+for (let date = new Date('2026-03-01'); date < endDate; date.setDate(date.getDate() + 1)) {
 	const dateStr = date.toLocaleDateString('en-CA');
 	document.title = dateStr;
 	const response = await fetch(`weather/${cityDir}/forecast/${dateStr}-12-02.json`);
