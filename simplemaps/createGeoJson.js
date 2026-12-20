@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // This script creates city.json and map.geojson. It has to be run once only.
 import fs from 'fs/promises';
-const features = [].concat(...await Promise.all(['cn', 'tw', 'vn', 'la', 'kh', 'th', 'mm', 'bd', 'bt', 'np', 'in', 'pk', 'lk', 'mv', 'ph', 'gu', 'pw', 'my', 'sg', 'bn', 'id', 'pg', 'jp', 'kr', 'kp', 'mn', 'af', 'ir', 'tj', 'kg', 'tm', 'uz', 'kz'].map(async c => { // The json files were downloaded from https://www.simplemaps.com/
+const features = [].concat(...await Promise.all(['cn', 'tw', 'vn', 'la', 'kh', 'th', 'mm', 'bd', 'bt', 'np', 'in', 'pk', 'lk', 'mv', 'ph', 'mp', 'gu', 'pw', 'my', 'sg', 'bn', 'id', 'pg', 'jp', 'kr', 'kp', 'mn', 'af', 'ir', 'tj', 'kg', 'tm', 'uz', 'kz'].map(async c => { // The json files were downloaded from https://www.simplemaps.com/
 	const { features } = await fs.readFile(`${c}.json`).then(JSON.parse);
 	return features;
 })));

@@ -1278,6 +1278,19 @@
     {
         "city": "PH12 Soccsksargen"
     },
+	{
+		"city": "MPX01 Rota"
+	},
+	{
+		"city": "MPX02 Tinian"
+	},
+	{
+		"city": "MPX03 Saipan",
+        "code": "401542100"
+	},
+	{
+		"city": "MPX04 Northern Islands"
+	},
     {
         "city": "GU Guam"
     },
