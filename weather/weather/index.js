@@ -105,7 +105,7 @@ for (const codeArrElement of codeArr) {
 				date.setDate(date.getDate() + 1);
 				f.uncomfortable = util.isUncomfortable(f);
 			});
-			forecastArr.push({ city: `${parent ?? ''}${city}`, forecast });
+			forecastArr.push({ city: `${parent ?? ''}${city}`, level: levelArr.join('>'), forecast });
 //			await c7dul.screenshot({ path: `${cityDir}/${parent ?? ''}${city}.webp`, clip: { x: 0, y: 0, width: 656, height: 254 } });
 			await c7dul.dispose();
 		} else {

@@ -39,9 +39,9 @@ echarts.init(document.getElementById('mainChart'), 'dark').setOption({
 			const { name, value } = params;
 			const city = forecastArr.find(city => city.city === name);
 			if (!city) return `${name} unknown`; // value is NaN
-			const { forecast } = city;
+			const { level, forecast } = city;
 			return [
-				`${name} 不舒适天数 ${value}`,
+				`${level??''}${name} 不舒适天数 ${value}`,
 				'<br>',
 				'<table width="672px">',
 				'<tr>',
