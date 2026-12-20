@@ -1,0 +1,1595 @@
+[
+	{
+		"city": "Shaanxi Province"
+	},
+	{
+		"city": "Shanghai Municipality"
+	},
+	{
+		"city": "Chongqing Municipality"
+	},
+	{
+		"city": "Zhejiang Province"
+	},
+	{
+		"city": "Jiangxi Province"
+	},
+	{
+		"city": "Yunnan Province"
+	},
+	{
+		"city": "Shandong Province"
+	},
+	{
+		"city": "Liaoning Province"
+	},
+	{
+		"city": "Tibet Autonomous Region"
+	},
+	{
+		"city": "Gansu province"
+	},
+	{
+		"city": "Hong Kong Special Administrative Region"
+	},
+	{
+		"city": "Qinghai Province"
+	},
+	{
+		"city": "Beijing Municipality"
+	},
+	{
+		"city": "Macao Special Administrative Region"
+	},
+	{
+		"city": "Inner Mongolia Autonomous Region"
+	},
+	{
+		"city": "Hubei Province"
+	},
+	{
+		"city": "Anhui Province"
+	},
+	{
+		"city": "Guizhou Province"
+	},
+	{
+		"city": "Ningxia Hui Autonomous Region"
+	},
+	{
+		"city": "Jiangsu Province"
+	},
+	{
+		"city": "Xinjiang Uygur Autonomous Region"
+	},
+	{
+		"city": "Shanxi Province"
+	},
+	{
+		"city": "Hunan Province"
+	},
+	{
+		"city": "Sichuan Province"
+	},
+	{
+		"city": "Guangxi Zhuang Autonomous Region"
+	},
+	{
+		"city": "Jilin Province"
+	},
+	{
+		"city": "Taiwan Province"
+	},
+	{
+		"city": "Hebei Province"
+	},
+	{
+		"city": "Tianjin Municipality"
+	},
+	{
+		"city": "Guangdong Province"
+	},
+	{
+		"city": "Fujian Province"
+	},
+	{
+		"city": "Heilongjiang Province"
+	},
+	{
+		"city": "Henan Province"
+	},
+	{
+		"city": "Hainan Province"
+	},
+	{
+		"city": "Kinmen"
+	},
+	{
+		"city": "Matsu Islands"
+	},
+	{
+		"city": "Penghu"
+	},
+	{
+		"city": "Taoyuan"
+	},
+	{
+		"city": "Hsinchu"
+	},
+	{
+		"city": "Hsinchu City"
+	},
+	{
+		"city": "Miaoli"
+	},
+	{
+		"city": "Taichung City"
+	},
+	{
+		"city": "Changhua"
+	},
+	{
+		"city": "Yunlin"
+	},
+	{
+		"city": "Chiayi"
+	},
+	{
+		"city": "Tainan City"
+	},
+	{
+		"city": "Kaohsiung City"
+	},
+	{
+		"city": "Pingtung"
+	},
+	{
+		"city": "Taitung"
+	},
+	{
+		"city": "Hualien"
+	},
+	{
+		"city": "Yilan"
+	},
+	{
+		"city": "New Taipei City"
+	},
+	{
+		"city": "Keelung City"
+	},
+	{
+		"city": "Nantou"
+	},
+	{
+		"city": "Taipei City"
+	},
+	{
+		"city": "Chiayi City"
+	},
+	{
+		"city": "Kon Tum"
+	},
+	{
+		"city": "Đắk Nông"
+	},
+	{
+		"city": "Đắk Lắk"
+	},
+	{
+		"city": "Gia Lai"
+	},
+	{
+		"city": "Bình Phước"
+	},
+	{
+		"city": "Tây Ninh"
+	},
+	{
+		"city": "Long An"
+	},
+	{
+		"city": "Ðong Tháp"
+	},
+	{
+		"city": "An Giang"
+	},
+	{
+		"city": "Kiên Giang"
+	},
+	{
+		"city": "Điện Biên"
+	},
+	{
+		"city": "Son La"
+	},
+	{
+		"city": "Thanh Hóa"
+	},
+	{
+		"city": "Nghệ An"
+	},
+	{
+		"city": "Ha Tinh"
+	},
+	{
+		"city": "Quảng Bình"
+	},
+	{
+		"city": "Quảng Trị"
+	},
+	{
+		"city": "Thừa Thiên - Huế"
+	},
+	{
+		"city": "Quàng Nam"
+	},
+	{
+		"city": "Hà Giang"
+	},
+	{
+		"city": "Cao Bằng"
+	},
+	{
+		"city": "Lào Cai"
+	},
+	{
+		"city": "Lai Chau"
+	},
+	{
+		"city": "Lạng Sơn"
+	},
+	{
+		"city": "Quảng Ninh"
+	},
+	{
+		"city": "Sóc Trăng"
+	},
+	{
+		"city": "Tiền Giang"
+	},
+	{
+		"city": "Bà Rịa - Vũng Tàu"
+	},
+	{
+		"city": "Hồ Chí Minh city"
+	},
+	{
+		"city": "Khánh Hòa"
+	},
+	{
+		"city": "Cà Mau"
+	},
+	{
+		"city": "Bạc Liêu"
+	},
+	{
+		"city": "Hau Giang"
+	},
+	{
+		"city": "Vĩnh Long"
+	},
+	{
+		"city": "Trà Vinh"
+	},
+	{
+		"city": "Bến Tre"
+	},
+	{
+		"city": "Đông Nam Bộ"
+	},
+	{
+		"city": "Bình Thuận"
+	},
+	{
+		"city": "Ninh Thuận"
+	},
+	{
+		"city": "Phú Yên"
+	},
+	{
+		"city": "Bình Định"
+	},
+	{
+		"city": "Quảng Ngãi"
+	},
+	{
+		"city": "Đà Nẵng"
+	},
+	{
+		"city": "Ninh Bình"
+	},
+	{
+		"city": "Nam Định"
+	},
+	{
+		"city": "Thái Bình"
+	},
+	{
+		"city": "Hải Phòng"
+	},
+	{
+		"city": "Hòa Bình"
+	},
+	{
+		"city": "Tuyên Quang"
+	},
+	{
+		"city": "Yên Bái"
+	},
+	{
+		"city": "Vĩnh Phúc"
+	},
+	{
+		"city": "Phú Thọ"
+	},
+	{
+		"city": "Ha Noi"
+	},
+	{
+		"city": "Đông Bắc"
+	},
+	{
+		"city": "Đồng Bằng Sông Hồng"
+	},
+	{
+		"city": "Bắc Ninh"
+	},
+	{
+		"city": "Bắc Giang"
+	},
+	{
+		"city": "Thái Nguyên"
+	},
+	{
+		"city": "Hải Dương"
+	},
+	{
+		"city": "Hà Nam"
+	},
+	{
+		"city": "Bình Dương"
+	},
+	{
+		"city": "Lâm Đồng"
+	},
+	{
+		"city": "Can Tho"
+	},
+	{
+		"city": "Attapeu"
+	},
+	{
+		"city": "Bokeo"
+	},
+	{
+		"city": "Bolikhamxai"
+	},
+	{
+		"city": "Champasack"
+	},
+	{
+		"city": "Houaphan"
+	},
+	{
+		"city": "Khammouan"
+	},
+	{
+		"city": "Louangnamtha"
+	},
+	{
+		"city": "Louangphabang"
+	},
+	{
+		"city": "Oudomxai"
+	},
+	{
+		"city": "Phongsaly"
+	},
+	{
+		"city": "Salavan"
+	},
+	{
+		"city": "Savannakhet"
+	},
+	{
+		"city": "Sekong"
+	},
+	{
+		"city": "Vientiane"
+	},
+	{
+		"city": "Vientiane Capital"
+	},
+	{
+		"city": "Xaignabouly"
+	},
+	{
+		"city": "Xaisomboon"
+	},
+	{
+		"city": "Xiengkhouang"
+	},
+	{
+		"city": "Banteay Meanchey"
+	},
+	{
+		"city": "Battambang"
+	},
+	{
+		"city": "Kampong Cham"
+	},
+	{
+		"city": "Kampong Chhnang"
+	},
+	{
+		"city": "Kampong Speu"
+	},
+	{
+		"city": "Kampong Thom"
+	},
+	{
+		"city": "Kampot"
+	},
+	{
+		"city": "Kandal"
+	},
+	{
+		"city": "Kep"
+	},
+	{
+		"city": "Koh Kong"
+	},
+	{
+		"city": "Kratie"
+	},
+	{
+		"city": "Mondul Kiri"
+	},
+	{
+		"city": "Oddar Meanchey"
+	},
+	{
+		"city": "Pailin"
+	},
+	{
+		"city": "Phnom Penh"
+	},
+	{
+		"city": "Preah Sihanouk"
+	},
+	{
+		"city": "Preah Vihear"
+	},
+	{
+		"city": "Prey Veng"
+	},
+	{
+		"city": "Pursat"
+	},
+	{
+		"city": "Ratanak Kiri"
+	},
+	{
+		"city": "Siemreap"
+	},
+	{
+		"city": "Stung Treng"
+	},
+	{
+		"city": "Svay Rieng"
+	},
+	{
+		"city": "Takeo"
+	},
+	{
+		"city": "Tboung Khmum"
+	},
+	{
+		"city": "Surin"
+	},
+	{
+		"city": "Si Sa Ket"
+	},
+	{
+		"city": "Ubon Ratchathani"
+	},
+	{
+		"city": "Sa Kaeo"
+	},
+	{
+		"city": "Buri Ram"
+	},
+	{
+		"city": "Trat"
+	},
+	{
+		"city": "Chanthaburi"
+	},
+	{
+		"city": "Satun"
+	},
+	{
+		"city": "Songkhla"
+	},
+	{
+		"city": "Yala"
+	},
+	{
+		"city": "Narathiwat"
+	},
+	{
+		"city": "Chiang Rai"
+	},
+	{
+		"city": "Chiang Mai"
+	},
+	{
+		"city": "Mae Hong Son"
+	},
+	{
+		"city": "Tak"
+	},
+	{
+		"city": "Kanchanaburi"
+	},
+	{
+		"city": "Prachuap Khiri Khan"
+	},
+	{
+		"city": "Phetchaburi"
+	},
+	{
+		"city": "Ratchaburi"
+	},
+	{
+		"city": "Chumphon"
+	},
+	{
+		"city": "Ranong"
+	},
+	{
+		"city": "Phayao"
+	},
+	{
+		"city": "Nan"
+	},
+	{
+		"city": "Uttaradit"
+	},
+	{
+		"city": "Phitsanulok"
+	},
+	{
+		"city": "Loei"
+	},
+	{
+		"city": "Bueng Kan"
+	},
+	{
+		"city": "Nong Khai"
+	},
+	{
+		"city": "Nakhon Phanom"
+	},
+	{
+		"city": "Mukdahan"
+	},
+	{
+		"city": "Amnat Charoen"
+	},
+	{
+		"city": "Phangnga"
+	},
+	{
+		"city": "Krabi"
+	},
+	{
+		"city": "Trang"
+	},
+	{
+		"city": "Pattani"
+	},
+	{
+		"city": "Phatthalung"
+	},
+	{
+		"city": "Nakhon Si Thammarat"
+	},
+	{
+		"city": "Surat Thani"
+	},
+	{
+		"city": "Samut Songkhram"
+	},
+	{
+		"city": "Samut Sakhon"
+	},
+	{
+		"city": "Bangkok Metropolis"
+	},
+	{
+		"city": "Samut Prakan"
+	},
+	{
+		"city": "Chachoengsao"
+	},
+	{
+		"city": "Phatthaya"
+	},
+	{
+		"city": "Rayong"
+	},
+	{
+		"city": "Phuket"
+	},
+	{
+		"city": "Khon Kaen"
+	},
+	{
+		"city": "Sakon Nakhon"
+	},
+	{
+		"city": "Suphan Buri"
+	},
+	{
+		"city": "Sing Buri"
+	},
+	{
+		"city": "Chai Nat"
+	},
+	{
+		"city": "Ang Thong"
+	},
+	{
+		"city": "Saraburi"
+	},
+	{
+		"city": "Nakhon Ratchasima"
+	},
+	{
+		"city": "Nakhon Nayok"
+	},
+	{
+		"city": "Pathum Thani"
+	},
+	{
+		"city": "Uthai Thani"
+	},
+	{
+		"city": "Kalasin"
+	},
+	{
+		"city": "Roi Et"
+	},
+	{
+		"city": "Maha Sarakham"
+	},
+	{
+		"city": "Nong Bua Lam Phu"
+	},
+	{
+		"city": "Lop Buri"
+	},
+	{
+		"city": "Udon Thani"
+	},
+	{
+		"city": "Phra Nakhon Si Ayutthaya"
+	},
+	{
+		"city": "Nonthaburi"
+	},
+	{
+		"city": "Nakhon Pathom"
+	},
+	{
+		"city": "Kamphaeng Phet"
+	},
+	{
+		"city": "Lampang"
+	},
+	{
+		"city": "Sukhothai"
+	},
+	{
+		"city": "Nakhon Sawan"
+	},
+	{
+		"city": "Phetchabun"
+	},
+	{
+		"city": "Phichit"
+	},
+	{
+		"city": "Chaiyaphum"
+	},
+	{
+		"city": "Phrae"
+	},
+	{
+		"city": "Lamphun"
+	},
+	{
+		"city": "Prachin Buri"
+	},
+	{
+		"city": "Yasothon"
+	},
+	{
+		"city": "Chon Buri"
+	},
+	{
+		"city": "Rakhine"
+	},
+	{
+		"city": "Chin"
+	},
+	{
+		"city": "Kachin"
+	},
+	{
+		"city": "Sagaing"
+	},
+	{
+		"city": "Shan"
+	},
+	{
+		"city": "Kayah"
+	},
+	{
+		"city": "Kayin"
+	},
+	{
+		"city": "Mon"
+	},
+	{
+		"city": "Tanintharyi"
+	},
+	{
+		"city": "Ayeyarwady"
+	},
+	{
+		"city": "Yangon"
+	},
+	{
+		"city": "Bago"
+	},
+	{
+		"city": "Magway"
+	},
+	{
+		"city": "Mandalay"
+	},
+	{
+		"city": "Barisal"
+	},
+	{
+		"city": "Chittagong"
+	},
+	{
+		"city": "Dhaka"
+	},
+	{
+		"city": "Khulna"
+	},
+	{
+		"city": "Mymensingh"
+	},
+	{
+		"city": "Rajshahi"
+	},
+	{
+		"city": "Rangpur"
+	},
+	{
+		"city": "Sylhet"
+	},
+	{
+		"city": "Tashi Yangtse"
+	},
+	{
+		"city": "Lhuntshi"
+	},
+	{
+		"city": "Bumthang"
+	},
+	{
+		"city": "Ha"
+	},
+	{
+		"city": "Samchi"
+	},
+	{
+		"city": "Chhukha"
+	},
+	{
+		"city": "Geylegphug"
+	},
+	{
+		"city": "Shemgang"
+	},
+	{
+		"city": "Samdrup Jongkhar"
+	},
+	{
+		"city": "Tashigang"
+	},
+	{
+		"city": "Thimphu"
+	},
+	{
+		"city": "Paro"
+	},
+	{
+		"city": "Gasa"
+	},
+	{
+		"city": "Chirang"
+	},
+	{
+		"city": "Wangdi Phodrang"
+	},
+	{
+		"city": "Daga"
+	},
+	{
+		"city": "Punakha"
+	},
+	{
+		"city": "Mongar"
+	},
+	{
+		"city": "Tongsa"
+	},
+	{
+		"city": "Pemagatsel"
+	},
+	{
+		"city": "Karnali"
+	},
+	{
+		"city": "Mahakali"
+	},
+	{
+		"city": "Seti"
+	},
+	{
+		"city": "Dhawalagiri"
+	},
+	{
+		"city": "Gandaki"
+	},
+	{
+		"city": "Bagmati"
+	},
+	{
+		"city": "Janakpur"
+	},
+	{
+		"city": "Sagarmatha"
+	},
+	{
+		"city": "Bhojpur"
+	},
+	{
+		"city": "Mechi"
+	},
+	{
+		"city": "Narayani"
+	},
+	{
+		"city": "Lumbini"
+	},
+	{
+		"city": "Rapti"
+	},
+	{
+		"city": "Bheri"
+	},
+	{
+		"city": "Andaman and Nicobar"
+	},
+	{
+		"city": "Telangana"
+	},
+	{
+		"city": "Andhra Pradesh"
+	},
+	{
+		"city": "Arunachal Pradesh"
+	},
+	{
+		"city": "Assam"
+	},
+	{
+		"city": "Bihar"
+	},
+	{
+		"city": "Chandigarh"
+	},
+	{
+		"city": "Chhattisgarh"
+	},
+	{
+		"city": "Dādra and Nagar Haveli and Damān and Diu"
+	},
+	{
+		"city": "Delhi"
+	},
+	{
+		"city": "Goa"
+	},
+	{
+		"city": "Gujarat"
+	},
+	{
+		"city": "Haryana"
+	},
+	{
+		"city": "Himachal Pradesh"
+	},
+	{
+		"city": "Jharkhand"
+	},
+	{
+		"city": "Karnataka"
+	},
+	{
+		"city": "Kerala"
+	},
+	{
+		"city": "Madhya Pradesh"
+	},
+	{
+		"city": "Maharashtra"
+	},
+	{
+		"city": "Manipur"
+	},
+	{
+		"city": "Meghalaya"
+	},
+	{
+		"city": "Mizoram"
+	},
+	{
+		"city": "Nagaland"
+	},
+	{
+		"city": "Orissa"
+	},
+	{
+		"city": "Puducherry"
+	},
+	{
+		"city": "Punjab"
+	},
+	{
+		"city": "Rajasthan"
+	},
+	{
+		"city": "Sikkim"
+	},
+	{
+		"city": "Tamil Nadu"
+	},
+	{
+		"city": "Tripura"
+	},
+	{
+		"city": "Uttar Pradesh"
+	},
+	{
+		"city": "Uttaranchal"
+	},
+	{
+		"city": "West Bengal"
+	},
+	{
+		"city": "Lakshadweep"
+	},
+	{
+		"city": "Jammu and Kashmir"
+	},
+	{
+		"city": "Ladakh"
+	},
+	{
+		"city": "Trikuṇāmalaya"
+	},
+	{
+		"city": "Mulativ"
+	},
+	{
+		"city": "Yāpanaya"
+	},
+	{
+		"city": "Kilinŏchchi"
+	},
+	{
+		"city": "Mannārama"
+	},
+	{
+		"city": "Puttalama"
+	},
+	{
+		"city": "Gampaha"
+	},
+	{
+		"city": "Kŏḷamba"
+	},
+	{
+		"city": "Kaḷutara"
+	},
+	{
+		"city": "Gālla"
+	},
+	{
+		"city": "Mātara"
+	},
+	{
+		"city": "Hambantŏṭa"
+	},
+	{
+		"city": "Ampāra"
+	},
+	{
+		"city": "Maḍakalapuva"
+	},
+	{
+		"city": "Ratnapura"
+	},
+	{
+		"city": "Mŏṇarāgala"
+	},
+	{
+		"city": "Kægalla"
+	},
+	{
+		"city": "Badulla"
+	},
+	{
+		"city": "Mātale"
+	},
+	{
+		"city": "Pŏḷŏnnaruva"
+	},
+	{
+		"city": "Kuruṇægala"
+	},
+	{
+		"city": "Anurādhapura"
+	},
+	{
+		"city": "Nuvara Ĕliya"
+	},
+	{
+		"city": "Vavuniyāva"
+	},
+	{
+		"city": "Mahanuvara"
+	},
+	{
+		"city": "Davao"
+	},
+	{
+		"city": "Caraga"
+	},
+	{
+		"city": "Northern Mindanao"
+	},
+	{
+		"city": "Autonomous Region in Muslim Mindanao"
+	},
+	{
+		"city": "Zamboanga Peninsula"
+	},
+	{
+		"city": "Mimaropa"
+	},
+	{
+		"city": "Calabarzon"
+	},
+	{
+		"city": "Eastern Visayas"
+	},
+	{
+		"city": "Bicol"
+	},
+	{
+		"city": "Central Luzon"
+	},
+	{
+		"city": "Cagayan Valley"
+	},
+	{
+		"city": "National Capital Region"
+	},
+	{
+		"city": "Cordillera Administrative Region"
+	},
+	{
+		"city": "Ilocos"
+	},
+	{
+		"city": "Central Visayas"
+	},
+	{
+		"city": "Western Visayas"
+	},
+	{
+		"city": "Soccsksargen"
+	},
+	{
+		"city": "Sabah"
+	},
+	{
+		"city": "Perlis"
+	},
+	{
+		"city": "Kedah"
+	},
+	{
+		"city": "Kelantan"
+	},
+	{
+		"city": "Perak"
+	},
+	{
+		"city": "Sarawak"
+	},
+	{
+		"city": "Pulau Pinang"
+	},
+	{
+		"city": "Selangor"
+	},
+	{
+		"city": "Negeri Sembilan"
+	},
+	{
+		"city": "Melaka"
+	},
+	{
+		"city": "Johor"
+	},
+	{
+		"city": "Pahang"
+	},
+	{
+		"city": "Terengganu"
+	},
+	{
+		"city": "Labuan"
+	},
+	{
+		"city": "Kuala Lumpur"
+	},
+	{
+		"city": "Putrajaya"
+	},
+	{
+		"city": "South West"
+	},
+	{
+		"city": "Central Singapore"
+	},
+	{
+		"city": "South East"
+	},
+	{
+		"city": "North East"
+	},
+	{
+		"city": "North West"
+	},
+	{
+		"city": "Temburong"
+	},
+	{
+		"city": "Brunei and Muara"
+	},
+	{
+		"city": "Tutong"
+	},
+	{
+		"city": "Belait"
+	},
+	{
+		"city": "North Kalimantan"
+	},
+	{
+		"city": "Nusa Tenggara Timur"
+	},
+	{
+		"city": "Kalimantan Barat"
+	},
+	{
+		"city": "Papua"
+	},
+	{
+		"city": "Jawa Timur"
+	},
+	{
+		"city": "Maluku"
+	},
+	{
+		"city": "Nusa Tenggara Barat"
+	},
+	{
+		"city": "Sulawesi Selatan"
+	},
+	{
+		"city": "Jawa Tengah"
+	},
+	{
+		"city": "Jawa Barat"
+	},
+	{
+		"city": "Jakarta Raya"
+	},
+	{
+		"city": "Banten"
+	},
+	{
+		"city": "Yogyakarta"
+	},
+	{
+		"city": "Sulawesi Tenggara"
+	},
+	{
+		"city": "Papua Barat"
+	},
+	{
+		"city": "Sulawesi Tengah"
+	},
+	{
+		"city": "Maluku Utara"
+	},
+	{
+		"city": "Kepulauan Riau"
+	},
+	{
+		"city": "Riau"
+	},
+	{
+		"city": "Gorontalo"
+	},
+	{
+		"city": "Sulawesi Utara"
+	},
+	{
+		"city": "Sulawesi Barat"
+	},
+	{
+		"city": "Jambi"
+	},
+	{
+		"city": "Sumatera Selatan"
+	},
+	{
+		"city": "Lampung"
+	},
+	{
+		"city": "Bengkulu"
+	},
+	{
+		"city": "Sumatera Barat"
+	},
+	{
+		"city": "Sumatera Utara"
+	},
+	{
+		"city": "Aceh"
+	},
+	{
+		"city": "Kalimantan Tengah"
+	},
+	{
+		"city": "Kalimantan Selatan"
+	},
+	{
+		"city": "Bali"
+	},
+	{
+		"city": "Bangka-Belitung"
+	},
+	{
+		"city": "Kalimantan Timur"
+	},
+	{
+		"city": "Kagoshima"
+	},
+	{
+		"city": "Ōita"
+	},
+	{
+		"city": "Fukuoka"
+	},
+	{
+		"city": "Saga"
+	},
+	{
+		"city": "Nagasaki"
+	},
+	{
+		"city": "Kumamoto"
+	},
+	{
+		"city": "Miyazaki"
+	},
+	{
+		"city": "Tokushima"
+	},
+	{
+		"city": "Kagawa"
+	},
+	{
+		"city": "Ehime"
+	},
+	{
+		"city": "Kōchi"
+	},
+	{
+		"city": "Shimane"
+	},
+	{
+		"city": "Yamaguchi"
+	},
+	{
+		"city": "Tottori"
+	},
+	{
+		"city": "Hyōgo"
+	},
+	{
+		"city": "Kyōto"
+	},
+	{
+		"city": "Fukui"
+	},
+	{
+		"city": "Ishikawa"
+	},
+	{
+		"city": "Toyama"
+	},
+	{
+		"city": "Niigata"
+	},
+	{
+		"city": "Yamagata"
+	},
+	{
+		"city": "Akita"
+	},
+	{
+		"city": "Aomori"
+	},
+	{
+		"city": "Iwate"
+	},
+	{
+		"city": "Miyagi"
+	},
+	{
+		"city": "Fukushima"
+	},
+	{
+		"city": "Ibaraki"
+	},
+	{
+		"city": "Chiba"
+	},
+	{
+		"city": "Tokyo"
+	},
+	{
+		"city": "Kanagawa"
+	},
+	{
+		"city": "Shizuoka"
+	},
+	{
+		"city": "Aichi"
+	},
+	{
+		"city": "Mie"
+	},
+	{
+		"city": "Wakayama"
+	},
+	{
+		"city": "Ōsaka"
+	},
+	{
+		"city": "Okayama"
+	},
+	{
+		"city": "Hiroshima"
+	},
+	{
+		"city": "Hokkaidō"
+	},
+	{
+		"city": "Okinawa"
+	},
+	{
+		"city": "Gunma"
+	},
+	{
+		"city": "Nagano"
+	},
+	{
+		"city": "Tochigi"
+	},
+	{
+		"city": "Gifu"
+	},
+	{
+		"city": "Shiga"
+	},
+	{
+		"city": "Saitama"
+	},
+	{
+		"city": "Yamanashi"
+	},
+	{
+		"city": "Nara"
+	},
+	{
+		"city": "Gangwon"
+	},
+	{
+		"city": "Gyeonggi"
+	},
+	{
+		"city": "South Chungcheong"
+	},
+	{
+		"city": "Incheon"
+	},
+	{
+		"city": "North Jeolla"
+	},
+	{
+		"city": "South Jeolla"
+	},
+	{
+		"city": "South Gyeongsang"
+	},
+	{
+		"city": "Busan"
+	},
+	{
+		"city": "Ulsan"
+	},
+	{
+		"city": "North Gyeongsang"
+	},
+	{
+		"city": "Jeju"
+	},
+	{
+		"city": "Seoul"
+	},
+	{
+		"city": "Daejeon"
+	},
+	{
+		"city": "Sejong"
+	},
+	{
+		"city": "North Chungcheong"
+	},
+	{
+		"city": "Gwangju"
+	},
+	{
+		"city": "Daegu"
+	},
+	{
+		"city": "Jagang"
+	},
+	{
+		"city": "Kangwon"
+	},
+	{
+		"city": "Nampo"
+	},
+	{
+		"city": "North Hamgyong"
+	},
+	{
+		"city": "North Hwanghae"
+	},
+	{
+		"city": "North Pyongan"
+	},
+	{
+		"city": "Pyongyang"
+	},
+	{
+		"city": "Ryanggang"
+	},
+	{
+		"city": "South Hamgyong"
+	},
+	{
+		"city": "South Hwanghae"
+	},
+	{
+		"city": "South Pyongan"
+	},
+	{
+		"city": "Rason"
+	},
+	{
+		"city": "Dornod"
+	},
+	{
+		"city": "Bayan-Ölgiy"
+	},
+	{
+		"city": "Hovd"
+	},
+	{
+		"city": "Sühbaatar"
+	},
+	{
+		"city": "Dornogovi"
+	},
+	{
+		"city": "Govi-Altay"
+	},
+	{
+		"city": "Bayanhongor"
+	},
+	{
+		"city": "Ömnögovi"
+	},
+	{
+		"city": "Hövsgöl"
+	},
+	{
+		"city": "Bulgan"
+	},
+	{
+		"city": "Uvs"
+	},
+	{
+		"city": "Selenge"
+	},
+	{
+		"city": "Dzavhan"
+	},
+	{
+		"city": "Hentiy"
+	},
+	{
+		"city": "Darhan-Uul"
+	},
+	{
+		"city": "Töv"
+	},
+	{
+		"city": "Arhangay"
+	},
+	{
+		"city": "Orhon"
+	},
+	{
+		"city": "Dundgovi"
+	},
+	{
+		"city": "Övörhangay"
+	},
+	{
+		"city": "Govĭ-Sümber"
+	},
+	{
+		"city": "Ulaanbaatar"
+	}
+]
