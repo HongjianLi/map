@@ -5,5 +5,5 @@ const features = [].concat(...await Promise.all(['cn', 'tw', 'vn', 'la', 'kh', '
 	const { features } = await fs.readFile(`${c}.json`).then(JSON.parse);
 	return features;
 })));
-await fs.writeFile('city.json', JSON.stringify(features.map(feature => ({ city: feature.properties.name })), null, '	'));
-await fs.writeFile('map.geojson', [ '{"type":"FeatureCollection","features":[', ...features.map((f, i) => `${JSON.stringify({type: f.type, properties: { id: f.properties.id, name: f.properties.name }, geometry: f.geometry})}${i + 1 < features.length ? ',' : ''}`), ']}' ].join('\n')); // Output each feature at a separate line.
+await fs.writeFile('city.json', JSON.stringify(features.map(feature => ({ city: `${feature.properties.id} ${feature.properties.name}` })), null, '	'));
+await fs.writeFile('map.geojson', [ '{"type":"FeatureCollection","features":[', ...features.map((f, i) => `${JSON.stringify({type: f.type, properties: { name: `${f.properties.id} ${f.properties.name}` }, geometry: f.geometry})}${i + 1 < features.length ? ',' : ''}`), ']}' ].join('\n')); // Output each feature at a separate line.

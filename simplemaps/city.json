@@ -1,2153 +1,2153 @@
 [
 	{
-		"city": "Shaanxi Province"
+		"city": "CNSN Shaanxi Province"
 	},
 	{
-		"city": "Shanghai Municipality"
+		"city": "CNSH Shanghai Municipality"
 	},
 	{
-		"city": "Chongqing Municipality"
+		"city": "CNCQ Chongqing Municipality"
 	},
 	{
-		"city": "Zhejiang Province"
+		"city": "CNZJ Zhejiang Province"
 	},
 	{
-		"city": "Jiangxi Province"
+		"city": "CNJX Jiangxi Province"
 	},
 	{
-		"city": "Yunnan Province"
+		"city": "CNYN Yunnan Province"
 	},
 	{
-		"city": "Shandong Province"
+		"city": "CNSD Shandong Province"
 	},
 	{
-		"city": "Liaoning Province"
+		"city": "CNLN Liaoning Province"
 	},
 	{
-		"city": "Tibet Autonomous Region"
+		"city": "CNXZ Tibet Autonomous Region"
 	},
 	{
-		"city": "Gansu province"
+		"city": "CNGS Gansu province"
 	},
 	{
-		"city": "Hong Kong Special Administrative Region"
+		"city": "CNHK Hong Kong Special Administrative Region"
 	},
 	{
-		"city": "Qinghai Province"
+		"city": "CNQH Qinghai Province"
 	},
 	{
-		"city": "Beijing Municipality"
+		"city": "CNBJ Beijing Municipality"
 	},
 	{
-		"city": "Macao Special Administrative Region"
+		"city": "CNMO Macao Special Administrative Region"
 	},
 	{
-		"city": "Inner Mongolia Autonomous Region"
+		"city": "CNNM Inner Mongolia Autonomous Region"
 	},
 	{
-		"city": "Hubei Province"
+		"city": "CNHB Hubei Province"
 	},
 	{
-		"city": "Anhui Province"
+		"city": "CNAH Anhui Province"
 	},
 	{
-		"city": "Guizhou Province"
+		"city": "CNGZ Guizhou Province"
 	},
 	{
-		"city": "Ningxia Hui Autonomous Region"
+		"city": "CNNX Ningxia Hui Autonomous Region"
 	},
 	{
-		"city": "Jiangsu Province"
+		"city": "CNJS Jiangsu Province"
 	},
 	{
-		"city": "Xinjiang Uygur Autonomous Region"
+		"city": "CNXJ Xinjiang Uygur Autonomous Region"
 	},
 	{
-		"city": "Shanxi Province"
+		"city": "CNSX Shanxi Province"
 	},
 	{
-		"city": "Hunan Province"
+		"city": "CNHN Hunan Province"
 	},
 	{
-		"city": "Sichuan Province"
+		"city": "CNSC Sichuan Province"
 	},
 	{
-		"city": "Guangxi Zhuang Autonomous Region"
+		"city": "CNGX Guangxi Zhuang Autonomous Region"
 	},
 	{
-		"city": "Jilin Province"
+		"city": "CNJL Jilin Province"
 	},
 	{
-		"city": "Taiwan Province"
+		"city": "CNTW Taiwan Province"
 	},
 	{
-		"city": "Hebei Province"
+		"city": "CNHE Hebei Province"
 	},
 	{
-		"city": "Tianjin Municipality"
+		"city": "CNTJ Tianjin Municipality"
 	},
 	{
-		"city": "Guangdong Province"
+		"city": "CNGD Guangdong Province"
 	},
 	{
-		"city": "Fujian Province"
+		"city": "CNFJ Fujian Province"
 	},
 	{
-		"city": "Heilongjiang Province"
+		"city": "CNHL Heilongjiang Province"
 	},
 	{
-		"city": "Henan Province"
+		"city": "CNHA Henan Province"
 	},
 	{
-		"city": "Hainan Province"
+		"city": "CNHI Hainan Province"
 	},
 	{
-		"city": "Kinmen"
+		"city": "TWKIN Kinmen"
 	},
 	{
-		"city": "Matsu Islands"
+		"city": "TWLIE Matsu Islands"
 	},
 	{
-		"city": "Penghu"
+		"city": "TWPEN Penghu"
 	},
 	{
-		"city": "Taoyuan"
+		"city": "TWTAO Taoyuan"
 	},
 	{
-		"city": "Hsinchu"
+		"city": "TWHSQ Hsinchu"
 	},
 	{
-		"city": "Hsinchu City"
+		"city": "TWHSZ Hsinchu City"
 	},
 	{
-		"city": "Miaoli"
+		"city": "TWMIA Miaoli"
 	},
 	{
-		"city": "Taichung City"
+		"city": "TWTXG Taichung City"
 	},
 	{
-		"city": "Changhua"
+		"city": "TWCHA Changhua"
 	},
 	{
-		"city": "Yunlin"
+		"city": "TWYUN Yunlin"
 	},
 	{
-		"city": "Chiayi"
+		"city": "TWCYQ Chiayi"
 	},
 	{
-		"city": "Tainan City"
+		"city": "TWTNN Tainan City"
 	},
 	{
-		"city": "Kaohsiung City"
+		"city": "TWKHH Kaohsiung City"
 	},
 	{
-		"city": "Pingtung"
+		"city": "TWPIF Pingtung"
 	},
 	{
-		"city": "Taitung"
+		"city": "TWTTT Taitung"
 	},
 	{
-		"city": "Hualien"
+		"city": "TWHUA Hualien"
 	},
 	{
-		"city": "Yilan"
+		"city": "TWILA Yilan"
 	},
 	{
-		"city": "New Taipei City"
+		"city": "TWNWT New Taipei City"
 	},
 	{
-		"city": "Keelung City"
+		"city": "TWKEE Keelung City"
 	},
 	{
-		"city": "Nantou"
+		"city": "TWNAN Nantou"
 	},
 	{
-		"city": "Taipei City"
+		"city": "TWTPE Taipei City"
 	},
 	{
-		"city": "Chiayi City"
+		"city": "TWCYI Chiayi City"
 	},
 	{
-		"city": "Kon Tum"
+		"city": "VN28 Kon Tum"
 	},
 	{
-		"city": "Đắk Nông"
+		"city": "VN72 Đắk Nông"
 	},
 	{
-		"city": "Đắk Lắk"
+		"city": "VN33 Đắk Lắk"
 	},
 	{
-		"city": "Gia Lai"
+		"city": "VN30 Gia Lai"
 	},
 	{
-		"city": "Bình Phước"
+		"city": "VN58 Bình Phước"
 	},
 	{
-		"city": "Tây Ninh"
+		"city": "VN37 Tây Ninh"
 	},
 	{
-		"city": "Long An"
+		"city": "VN41 Long An"
 	},
 	{
-		"city": "Ðong Tháp"
+		"city": "VN45 Ðong Tháp"
 	},
 	{
-		"city": "An Giang"
+		"city": "VN44 An Giang"
 	},
 	{
-		"city": "Kiên Giang"
+		"city": "VN47 Kiên Giang"
 	},
 	{
-		"city": "Điện Biên"
+		"city": "VN71 Điện Biên"
 	},
 	{
-		"city": "Son La"
+		"city": "VN05 Son La"
 	},
 	{
-		"city": "Thanh Hóa"
+		"city": "VN21 Thanh Hóa"
 	},
 	{
-		"city": "Nghệ An"
+		"city": "VN22 Nghệ An"
 	},
 	{
-		"city": "Ha Tinh"
+		"city": "VN23 Ha Tinh"
 	},
 	{
-		"city": "Quảng Bình"
+		"city": "VN24 Quảng Bình"
 	},
 	{
-		"city": "Quảng Trị"
+		"city": "VN25 Quảng Trị"
 	},
 	{
-		"city": "Thừa Thiên - Huế"
+		"city": "VN26 Thừa Thiên - Huế"
 	},
 	{
-		"city": "Quàng Nam"
+		"city": "VN27 Quàng Nam"
 	},
 	{
-		"city": "Hà Giang"
+		"city": "VN03 Hà Giang"
 	},
 	{
-		"city": "Cao Bằng"
+		"city": "VN04 Cao Bằng"
 	},
 	{
-		"city": "Lào Cai"
+		"city": "VN02 Lào Cai"
 	},
 	{
-		"city": "Lai Chau"
+		"city": "VN01 Lai Chau"
 	},
 	{
-		"city": "Lạng Sơn"
+		"city": "VN09 Lạng Sơn"
 	},
 	{
-		"city": "Quảng Ninh"
+		"city": "VN13 Quảng Ninh"
 	},
 	{
-		"city": "Sóc Trăng"
+		"city": "VN52 Sóc Trăng"
 	},
 	{
-		"city": "Tiền Giang"
+		"city": "VN46 Tiền Giang"
 	},
 	{
-		"city": "Bà Rịa - Vũng Tàu"
+		"city": "VN43 Bà Rịa - Vũng Tàu"
 	},
 	{
-		"city": "Hồ Chí Minh city"
+		"city": "VNSG Hồ Chí Minh city"
 	},
 	{
-		"city": "Khánh Hòa"
+		"city": "VN34 Khánh Hòa"
 	},
 	{
-		"city": "Cà Mau"
+		"city": "VN59 Cà Mau"
 	},
 	{
-		"city": "Bạc Liêu"
+		"city": "VN55 Bạc Liêu"
 	},
 	{
-		"city": "Hau Giang"
+		"city": "VN73 Hau Giang"
 	},
 	{
-		"city": "Vĩnh Long"
+		"city": "VN49 Vĩnh Long"
 	},
 	{
-		"city": "Trà Vinh"
+		"city": "VN51 Trà Vinh"
 	},
 	{
-		"city": "Bến Tre"
+		"city": "VN50 Bến Tre"
 	},
 	{
-		"city": "Đông Nam Bộ"
+		"city": "VN39 Đông Nam Bộ"
 	},
 	{
-		"city": "Bình Thuận"
+		"city": "VN40 Bình Thuận"
 	},
 	{
-		"city": "Ninh Thuận"
+		"city": "VN36 Ninh Thuận"
 	},
 	{
-		"city": "Phú Yên"
+		"city": "VN32 Phú Yên"
 	},
 	{
-		"city": "Bình Định"
+		"city": "VN31 Bình Định"
 	},
 	{
-		"city": "Quảng Ngãi"
+		"city": "VN29 Quảng Ngãi"
 	},
 	{
-		"city": "Đà Nẵng"
+		"city": "VNDN Đà Nẵng"
 	},
 	{
-		"city": "Ninh Bình"
+		"city": "VN18 Ninh Bình"
 	},
 	{
-		"city": "Nam Định"
+		"city": "VN67 Nam Định"
 	},
 	{
-		"city": "Thái Bình"
+		"city": "VN20 Thái Bình"
 	},
 	{
-		"city": "Hải Phòng"
+		"city": "VNHP Hải Phòng"
 	},
 	{
-		"city": "Hòa Bình"
+		"city": "VN14 Hòa Bình"
 	},
 	{
-		"city": "Tuyên Quang"
+		"city": "VN07 Tuyên Quang"
 	},
 	{
-		"city": "Yên Bái"
+		"city": "VN06 Yên Bái"
 	},
 	{
-		"city": "Vĩnh Phúc"
+		"city": "VN70 Vĩnh Phúc"
 	},
 	{
-		"city": "Phú Thọ"
+		"city": "VN68 Phú Thọ"
 	},
 	{
-		"city": "Ha Noi"
+		"city": "VNHN Ha Noi"
 	},
 	{
-		"city": "Đông Bắc"
+		"city": "VN53 Đông Bắc"
 	},
 	{
-		"city": "Đồng Bằng Sông Hồng"
+		"city": "VN66 Đồng Bằng Sông Hồng"
 	},
 	{
-		"city": "Bắc Ninh"
+		"city": "VN56 Bắc Ninh"
 	},
 	{
-		"city": "Bắc Giang"
+		"city": "VN54 Bắc Giang"
 	},
 	{
-		"city": "Thái Nguyên"
+		"city": "VN69 Thái Nguyên"
 	},
 	{
-		"city": "Hải Dương"
+		"city": "VN61 Hải Dương"
 	},
 	{
-		"city": "Hà Nam"
+		"city": "VN63 Hà Nam"
 	},
 	{
-		"city": "Bình Dương"
+		"city": "VN57 Bình Dương"
 	},
 	{
-		"city": "Lâm Đồng"
+		"city": "VN35 Lâm Đồng"
 	},
 	{
-		"city": "Can Tho"
+		"city": "VNCT Can Tho"
 	},
 	{
-		"city": "Attapeu"
+		"city": "LAAT Attapeu"
 	},
 	{
-		"city": "Bokeo"
+		"city": "LABK Bokeo"
 	},
 	{
-		"city": "Bolikhamxai"
+		"city": "LABL Bolikhamxai"
 	},
 	{
-		"city": "Champasack"
+		"city": "LACH Champasack"
 	},
 	{
-		"city": "Houaphan"
+		"city": "LAHO Houaphan"
 	},
 	{
-		"city": "Khammouan"
+		"city": "LAKH Khammouan"
 	},
 	{
-		"city": "Louangnamtha"
+		"city": "LALM Louangnamtha"
 	},
 	{
-		"city": "Louangphabang"
+		"city": "LALP Louangphabang"
 	},
 	{
-		"city": "Oudomxai"
+		"city": "LAOU Oudomxai"
 	},
 	{
-		"city": "Phongsaly"
+		"city": "LAPH Phongsaly"
 	},
 	{
-		"city": "Salavan"
+		"city": "LASL Salavan"
 	},
 	{
-		"city": "Savannakhet"
+		"city": "LASV Savannakhet"
 	},
 	{
-		"city": "Sekong"
+		"city": "LAXE Sekong"
 	},
 	{
-		"city": "Vientiane"
+		"city": "LAVI Vientiane"
 	},
 	{
-		"city": "Vientiane Capital"
+		"city": "LAVT Vientiane Capital"
 	},
 	{
-		"city": "Xaignabouly"
+		"city": "LAXA Xaignabouly"
 	},
 	{
-		"city": "Xaisomboon"
+		"city": "LAXS Xaisomboon"
 	},
 	{
-		"city": "Xiengkhouang"
+		"city": "LAXI Xiengkhouang"
 	},
 	{
-		"city": "Banteay Meanchey"
+		"city": "KH1 Banteay Meanchey"
 	},
 	{
-		"city": "Battambang"
+		"city": "KH2 Battambang"
 	},
 	{
-		"city": "Kampong Cham"
+		"city": "KH3 Kampong Cham"
 	},
 	{
-		"city": "Kampong Chhnang"
+		"city": "KH4 Kampong Chhnang"
 	},
 	{
-		"city": "Kampong Speu"
+		"city": "KH5 Kampong Speu"
 	},
 	{
-		"city": "Kampong Thom"
+		"city": "KH6 Kampong Thom"
 	},
 	{
-		"city": "Kampot"
+		"city": "KH7 Kampot"
 	},
 	{
-		"city": "Kandal"
+		"city": "KH8 Kandal"
 	},
 	{
-		"city": "Kep"
+		"city": "KH23 Kep"
 	},
 	{
-		"city": "Koh Kong"
+		"city": "KH9 Koh Kong"
 	},
 	{
-		"city": "Kratie"
+		"city": "KH10 Kratie"
 	},
 	{
-		"city": "Mondul Kiri"
+		"city": "KH11 Mondul Kiri"
 	},
 	{
-		"city": "Oddar Meanchey"
+		"city": "KH22 Oddar Meanchey"
 	},
 	{
-		"city": "Pailin"
+		"city": "KH24 Pailin"
 	},
 	{
-		"city": "Phnom Penh"
+		"city": "KH12 Phnom Penh"
 	},
 	{
-		"city": "Preah Sihanouk"
+		"city": "KH18 Preah Sihanouk"
 	},
 	{
-		"city": "Preah Vihear"
+		"city": "KH13 Preah Vihear"
 	},
 	{
-		"city": "Prey Veng"
+		"city": "KH14 Prey Veng"
 	},
 	{
-		"city": "Pursat"
+		"city": "KH15 Pursat"
 	},
 	{
-		"city": "Ratanak Kiri"
+		"city": "KH16 Ratanak Kiri"
 	},
 	{
-		"city": "Siemreap"
+		"city": "KH17 Siemreap"
 	},
 	{
-		"city": "Stung Treng"
+		"city": "KH19 Stung Treng"
 	},
 	{
-		"city": "Svay Rieng"
+		"city": "KH20 Svay Rieng"
 	},
 	{
-		"city": "Takeo"
+		"city": "KH21 Takeo"
 	},
 	{
-		"city": "Tboung Khmum"
+		"city": "KH25 Tboung Khmum"
 	},
 	{
-		"city": "Surin"
+		"city": "TH32 Surin"
 	},
 	{
-		"city": "Si Sa Ket"
+		"city": "TH33 Si Sa Ket"
 	},
 	{
-		"city": "Ubon Ratchathani"
+		"city": "TH34 Ubon Ratchathani"
 	},
 	{
-		"city": "Sa Kaeo"
+		"city": "TH27 Sa Kaeo"
 	},
 	{
-		"city": "Buri Ram"
+		"city": "TH31 Buri Ram"
 	},
 	{
-		"city": "Trat"
+		"city": "TH23 Trat"
 	},
 	{
-		"city": "Chanthaburi"
+		"city": "TH22 Chanthaburi"
 	},
 	{
-		"city": "Satun"
+		"city": "TH91 Satun"
 	},
 	{
-		"city": "Songkhla"
+		"city": "TH90 Songkhla"
 	},
 	{
-		"city": "Yala"
+		"city": "TH95 Yala"
 	},
 	{
-		"city": "Narathiwat"
+		"city": "TH96 Narathiwat"
 	},
 	{
-		"city": "Chiang Rai"
+		"city": "TH57 Chiang Rai"
 	},
 	{
-		"city": "Chiang Mai"
+		"city": "TH50 Chiang Mai"
 	},
 	{
-		"city": "Mae Hong Son"
+		"city": "TH58 Mae Hong Son"
 	},
 	{
-		"city": "Tak"
+		"city": "TH63 Tak"
 	},
 	{
-		"city": "Kanchanaburi"
+		"city": "TH71 Kanchanaburi"
 	},
 	{
-		"city": "Prachuap Khiri Khan"
+		"city": "TH77 Prachuap Khiri Khan"
 	},
 	{
-		"city": "Phetchaburi"
+		"city": "TH76 Phetchaburi"
 	},
 	{
-		"city": "Ratchaburi"
+		"city": "TH70 Ratchaburi"
 	},
 	{
-		"city": "Chumphon"
+		"city": "TH86 Chumphon"
 	},
 	{
-		"city": "Ranong"
+		"city": "TH85 Ranong"
 	},
 	{
-		"city": "Phayao"
+		"city": "TH56 Phayao"
 	},
 	{
-		"city": "Nan"
+		"city": "TH55 Nan"
 	},
 	{
-		"city": "Uttaradit"
+		"city": "TH53 Uttaradit"
 	},
 	{
-		"city": "Phitsanulok"
+		"city": "TH65 Phitsanulok"
 	},
 	{
-		"city": "Loei"
+		"city": "TH42 Loei"
 	},
 	{
-		"city": "Bueng Kan"
+		"city": "TH38 Bueng Kan"
 	},
 	{
-		"city": "Nong Khai"
+		"city": "TH43 Nong Khai"
 	},
 	{
-		"city": "Nakhon Phanom"
+		"city": "TH48 Nakhon Phanom"
 	},
 	{
-		"city": "Mukdahan"
+		"city": "TH49 Mukdahan"
 	},
 	{
-		"city": "Amnat Charoen"
+		"city": "TH37 Amnat Charoen"
 	},
 	{
-		"city": "Phangnga"
+		"city": "TH82 Phangnga"
 	},
 	{
-		"city": "Krabi"
+		"city": "TH81 Krabi"
 	},
 	{
-		"city": "Trang"
+		"city": "TH92 Trang"
 	},
 	{
-		"city": "Pattani"
+		"city": "TH94 Pattani"
 	},
 	{
-		"city": "Phatthalung"
+		"city": "TH93 Phatthalung"
 	},
 	{
-		"city": "Nakhon Si Thammarat"
+		"city": "TH80 Nakhon Si Thammarat"
 	},
 	{
-		"city": "Surat Thani"
+		"city": "TH84 Surat Thani"
 	},
 	{
-		"city": "Samut Songkhram"
+		"city": "TH75 Samut Songkhram"
 	},
 	{
-		"city": "Samut Sakhon"
+		"city": "TH74 Samut Sakhon"
 	},
 	{
-		"city": "Bangkok Metropolis"
+		"city": "TH10 Bangkok Metropolis"
 	},
 	{
-		"city": "Samut Prakan"
+		"city": "TH11 Samut Prakan"
 	},
 	{
-		"city": "Chachoengsao"
+		"city": "TH24 Chachoengsao"
 	},
 	{
-		"city": "Phatthaya"
+		"city": "THS Phatthaya"
 	},
 	{
-		"city": "Rayong"
+		"city": "TH21 Rayong"
 	},
 	{
-		"city": "Phuket"
+		"city": "TH83 Phuket"
 	},
 	{
-		"city": "Khon Kaen"
+		"city": "TH40 Khon Kaen"
 	},
 	{
-		"city": "Sakon Nakhon"
+		"city": "TH47 Sakon Nakhon"
 	},
 	{
-		"city": "Suphan Buri"
+		"city": "TH72 Suphan Buri"
 	},
 	{
-		"city": "Sing Buri"
+		"city": "TH17 Sing Buri"
 	},
 	{
-		"city": "Chai Nat"
+		"city": "TH18 Chai Nat"
 	},
 	{
-		"city": "Ang Thong"
+		"city": "TH15 Ang Thong"
 	},
 	{
-		"city": "Saraburi"
+		"city": "TH19 Saraburi"
 	},
 	{
-		"city": "Nakhon Ratchasima"
+		"city": "TH30 Nakhon Ratchasima"
 	},
 	{
-		"city": "Nakhon Nayok"
+		"city": "TH26 Nakhon Nayok"
 	},
 	{
-		"city": "Pathum Thani"
+		"city": "TH13 Pathum Thani"
 	},
 	{
-		"city": "Uthai Thani"
+		"city": "TH61 Uthai Thani"
 	},
 	{
-		"city": "Kalasin"
+		"city": "TH46 Kalasin"
 	},
 	{
-		"city": "Roi Et"
+		"city": "TH45 Roi Et"
 	},
 	{
-		"city": "Maha Sarakham"
+		"city": "TH44 Maha Sarakham"
 	},
 	{
-		"city": "Nong Bua Lam Phu"
+		"city": "TH39 Nong Bua Lam Phu"
 	},
 	{
-		"city": "Lop Buri"
+		"city": "TH16 Lop Buri"
 	},
 	{
-		"city": "Udon Thani"
+		"city": "TH41 Udon Thani"
 	},
 	{
-		"city": "Phra Nakhon Si Ayutthaya"
+		"city": "TH14 Phra Nakhon Si Ayutthaya"
 	},
 	{
-		"city": "Nonthaburi"
+		"city": "TH12 Nonthaburi"
 	},
 	{
-		"city": "Nakhon Pathom"
+		"city": "TH73 Nakhon Pathom"
 	},
 	{
-		"city": "Kamphaeng Phet"
+		"city": "TH62 Kamphaeng Phet"
 	},
 	{
-		"city": "Lampang"
+		"city": "TH52 Lampang"
 	},
 	{
-		"city": "Sukhothai"
+		"city": "TH64 Sukhothai"
 	},
 	{
-		"city": "Nakhon Sawan"
+		"city": "TH60 Nakhon Sawan"
 	},
 	{
-		"city": "Phetchabun"
+		"city": "TH67 Phetchabun"
 	},
 	{
-		"city": "Phichit"
+		"city": "TH66 Phichit"
 	},
 	{
-		"city": "Chaiyaphum"
+		"city": "TH36 Chaiyaphum"
 	},
 	{
-		"city": "Phrae"
+		"city": "TH54 Phrae"
 	},
 	{
-		"city": "Lamphun"
+		"city": "TH51 Lamphun"
 	},
 	{
-		"city": "Prachin Buri"
+		"city": "TH25 Prachin Buri"
 	},
 	{
-		"city": "Yasothon"
+		"city": "TH35 Yasothon"
 	},
 	{
-		"city": "Chon Buri"
+		"city": "TH20 Chon Buri"
 	},
 	{
-		"city": "Rakhine"
+		"city": "MM16 Rakhine"
 	},
 	{
-		"city": "Chin"
+		"city": "MM14 Chin"
 	},
 	{
-		"city": "Kachin"
+		"city": "MM11 Kachin"
 	},
 	{
-		"city": "Sagaing"
+		"city": "MM01 Sagaing"
 	},
 	{
-		"city": "Shan"
+		"city": "MM17 Shan"
 	},
 	{
-		"city": "Kayah"
+		"city": "MM12 Kayah"
 	},
 	{
-		"city": "Kayin"
+		"city": "MM13 Kayin"
 	},
 	{
-		"city": "Mon"
+		"city": "MM15 Mon"
 	},
 	{
-		"city": "Tanintharyi"
+		"city": "MM05 Tanintharyi"
 	},
 	{
-		"city": "Ayeyarwady"
+		"city": "MM07 Ayeyarwady"
 	},
 	{
-		"city": "Yangon"
+		"city": "MM06 Yangon"
 	},
 	{
-		"city": "Bago"
+		"city": "MM02 Bago"
 	},
 	{
-		"city": "Magway"
+		"city": "MM03 Magway"
 	},
 	{
-		"city": "Mandalay"
+		"city": "MM04 Mandalay"
 	},
 	{
-		"city": "Barisal"
+		"city": "BDA Barisal"
 	},
 	{
-		"city": "Chittagong"
+		"city": "BDB Chittagong"
 	},
 	{
-		"city": "Dhaka"
+		"city": "BDC Dhaka"
 	},
 	{
-		"city": "Khulna"
+		"city": "BDD Khulna"
 	},
 	{
-		"city": "Mymensingh"
+		"city": "BDH Mymensingh"
 	},
 	{
-		"city": "Rajshahi"
+		"city": "BDE Rajshahi"
 	},
 	{
-		"city": "Rangpur"
+		"city": "BDF Rangpur"
 	},
 	{
-		"city": "Sylhet"
+		"city": "BDG Sylhet"
 	},
 	{
-		"city": "Tashi Yangtse"
+		"city": "BTTY Tashi Yangtse"
 	},
 	{
-		"city": "Lhuntshi"
+		"city": "BT44 Lhuntshi"
 	},
 	{
-		"city": "Bumthang"
+		"city": "BT33 Bumthang"
 	},
 	{
-		"city": "Ha"
+		"city": "BT13 Ha"
 	},
 	{
-		"city": "Samchi"
+		"city": "BT14 Samchi"
 	},
 	{
-		"city": "Chhukha"
+		"city": "BT12 Chhukha"
 	},
 	{
-		"city": "Geylegphug"
+		"city": "BT31 Geylegphug"
 	},
 	{
-		"city": "Shemgang"
+		"city": "BT34 Shemgang"
 	},
 	{
-		"city": "Samdrup Jongkhar"
+		"city": "BT45 Samdrup Jongkhar"
 	},
 	{
-		"city": "Tashigang"
+		"city": "BT41 Tashigang"
 	},
 	{
-		"city": "Thimphu"
+		"city": "BT15 Thimphu"
 	},
 	{
-		"city": "Paro"
+		"city": "BT11 Paro"
 	},
 	{
-		"city": "Gasa"
+		"city": "BTGA Gasa"
 	},
 	{
-		"city": "Chirang"
+		"city": "BT21 Chirang"
 	},
 	{
-		"city": "Wangdi Phodrang"
+		"city": "BT24 Wangdi Phodrang"
 	},
 	{
-		"city": "Daga"
+		"city": "BT22 Daga"
 	},
 	{
-		"city": "Punakha"
+		"city": "BT23 Punakha"
 	},
 	{
-		"city": "Mongar"
+		"city": "BT42 Mongar"
 	},
 	{
-		"city": "Tongsa"
+		"city": "BT32 Tongsa"
 	},
 	{
-		"city": "Pemagatsel"
+		"city": "BT43 Pemagatsel"
 	},
 	{
-		"city": "Karnali"
+		"city": "NPKA Karnali"
 	},
 	{
-		"city": "Mahakali"
+		"city": "NPMA Mahakali"
 	},
 	{
-		"city": "Seti"
+		"city": "NPSE Seti"
 	},
 	{
-		"city": "Dhawalagiri"
+		"city": "NPDH Dhawalagiri"
 	},
 	{
-		"city": "Gandaki"
+		"city": "NPGA Gandaki"
 	},
 	{
-		"city": "Bagmati"
+		"city": "NPBA Bagmati"
 	},
 	{
-		"city": "Janakpur"
+		"city": "NPJA Janakpur"
 	},
 	{
-		"city": "Sagarmatha"
+		"city": "NPSA Sagarmatha"
 	},
 	{
-		"city": "Bhojpur"
+		"city": "NPKO Bhojpur"
 	},
 	{
-		"city": "Mechi"
+		"city": "NPME Mechi"
 	},
 	{
-		"city": "Narayani"
+		"city": "NPNA Narayani"
 	},
 	{
-		"city": "Lumbini"
+		"city": "NPLU Lumbini"
 	},
 	{
-		"city": "Rapti"
+		"city": "NPRA Rapti"
 	},
 	{
-		"city": "Bheri"
+		"city": "NPBH Bheri"
 	},
 	{
-		"city": "Andaman and Nicobar"
+		"city": "INAN Andaman and Nicobar"
 	},
 	{
-		"city": "Telangana"
+		"city": "INTG Telangana"
 	},
 	{
-		"city": "Andhra Pradesh"
+		"city": "INAP Andhra Pradesh"
 	},
 	{
-		"city": "Arunachal Pradesh"
+		"city": "INAR Arunachal Pradesh"
 	},
 	{
-		"city": "Assam"
+		"city": "INAS Assam"
 	},
 	{
-		"city": "Bihar"
+		"city": "INBR Bihar"
 	},
 	{
-		"city": "Chandigarh"
+		"city": "INCH Chandigarh"
 	},
 	{
-		"city": "Chhattisgarh"
+		"city": "INCT Chhattisgarh"
 	},
 	{
-		"city": "Dādra and Nagar Haveli and Damān and Diu"
+		"city": "INDH Dādra and Nagar Haveli and Damān and Diu"
 	},
 	{
-		"city": "Delhi"
+		"city": "INDL Delhi"
 	},
 	{
-		"city": "Goa"
+		"city": "INGA Goa"
 	},
 	{
-		"city": "Gujarat"
+		"city": "INGJ Gujarat"
 	},
 	{
-		"city": "Haryana"
+		"city": "INHR Haryana"
 	},
 	{
-		"city": "Himachal Pradesh"
+		"city": "INHP Himachal Pradesh"
 	},
 	{
-		"city": "Jharkhand"
+		"city": "INJH Jharkhand"
 	},
 	{
-		"city": "Karnataka"
+		"city": "INKA Karnataka"
 	},
 	{
-		"city": "Kerala"
+		"city": "INKL Kerala"
 	},
 	{
-		"city": "Madhya Pradesh"
+		"city": "INMP Madhya Pradesh"
 	},
 	{
-		"city": "Maharashtra"
+		"city": "INMH Maharashtra"
 	},
 	{
-		"city": "Manipur"
+		"city": "INMN Manipur"
 	},
 	{
-		"city": "Meghalaya"
+		"city": "INML Meghalaya"
 	},
 	{
-		"city": "Mizoram"
+		"city": "INMZ Mizoram"
 	},
 	{
-		"city": "Nagaland"
+		"city": "INNL Nagaland"
 	},
 	{
-		"city": "Orissa"
+		"city": "INOR Orissa"
 	},
 	{
-		"city": "Puducherry"
+		"city": "INPY Puducherry"
 	},
 	{
-		"city": "Punjab"
+		"city": "INPB Punjab"
 	},
 	{
-		"city": "Rajasthan"
+		"city": "INRJ Rajasthan"
 	},
 	{
-		"city": "Sikkim"
+		"city": "INSK Sikkim"
 	},
 	{
-		"city": "Tamil Nadu"
+		"city": "INTN Tamil Nadu"
 	},
 	{
-		"city": "Tripura"
+		"city": "INTR Tripura"
 	},
 	{
-		"city": "Uttar Pradesh"
+		"city": "INUP Uttar Pradesh"
 	},
 	{
-		"city": "Uttaranchal"
+		"city": "INUT Uttaranchal"
 	},
 	{
-		"city": "West Bengal"
+		"city": "INWB West Bengal"
 	},
 	{
-		"city": "Lakshadweep"
+		"city": "INLD Lakshadweep"
 	},
 	{
-		"city": "Jammu and Kashmir"
+		"city": "INJK Jammu and Kashmir"
 	},
 	{
-		"city": "Ladakh"
+		"city": "INLA Ladakh"
 	},
 	{
-		"city": "Northern Areas"
+		"city": "PKGB Northern Areas"
 	},
 	{
-		"city": "K.P."
+		"city": "PKKP K.P."
 	},
 	{
-		"city": "Baluchistan"
+		"city": "PKBA Baluchistan"
 	},
 	{
-		"city": "Punjab"
+		"city": "PKPB Punjab"
 	},
 	{
-		"city": "Sind"
+		"city": "PKSD Sind"
 	},
 	{
-		"city": "Azad Kashmir"
+		"city": "PKJK Azad Kashmir"
 	},
 	{
-		"city": "F.C.T."
+		"city": "PKIS F.C.T."
 	},
 	{
-		"city": "Trikuṇāmalaya"
+		"city": "LK53 Trikuṇāmalaya"
 	},
 	{
-		"city": "Mulativ"
+		"city": "LK45 Mulativ"
 	},
 	{
-		"city": "Yāpanaya"
+		"city": "LK41 Yāpanaya"
 	},
 	{
-		"city": "Kilinŏchchi"
+		"city": "LK42 Kilinŏchchi"
 	},
 	{
-		"city": "Mannārama"
+		"city": "LK43 Mannārama"
 	},
 	{
-		"city": "Puttalama"
+		"city": "LK62 Puttalama"
 	},
 	{
-		"city": "Gampaha"
+		"city": "LK12 Gampaha"
 	},
 	{
-		"city": "Kŏḷamba"
+		"city": "LK11 Kŏḷamba"
 	},
 	{
-		"city": "Kaḷutara"
+		"city": "LK13 Kaḷutara"
 	},
 	{
-		"city": "Gālla"
+		"city": "LK31 Gālla"
 	},
 	{
-		"city": "Mātara"
+		"city": "LK32 Mātara"
 	},
 	{
-		"city": "Hambantŏṭa"
+		"city": "LK33 Hambantŏṭa"
 	},
 	{
-		"city": "Ampāra"
+		"city": "LK52 Ampāra"
 	},
 	{
-		"city": "Maḍakalapuva"
+		"city": "LK51 Maḍakalapuva"
 	},
 	{
-		"city": "Ratnapura"
+		"city": "LK91 Ratnapura"
 	},
 	{
-		"city": "Mŏṇarāgala"
+		"city": "LK82 Mŏṇarāgala"
 	},
 	{
-		"city": "Kægalla"
+		"city": "LK92 Kægalla"
 	},
 	{
-		"city": "Badulla"
+		"city": "LK81 Badulla"
 	},
 	{
-		"city": "Mātale"
+		"city": "LK22 Mātale"
 	},
 	{
-		"city": "Pŏḷŏnnaruva"
+		"city": "LK72 Pŏḷŏnnaruva"
 	},
 	{
-		"city": "Kuruṇægala"
+		"city": "LK61 Kuruṇægala"
 	},
 	{
-		"city": "Anurādhapura"
+		"city": "LK71 Anurādhapura"
 	},
 	{
-		"city": "Nuvara Ĕliya"
+		"city": "LK23 Nuvara Ĕliya"
 	},
 	{
-		"city": "Vavuniyāva"
+		"city": "LK44 Vavuniyāva"
 	},
 	{
-		"city": "Mahanuvara"
+		"city": "LK21 Mahanuvara"
 	},
 	{
-		"city": "Addu"
+		"city": "MV01 Addu"
 	},
 	{
-		"city": "Gnaviyani"
+		"city": "MV29 Gnaviyani"
 	},
 	{
-		"city": "Gaafu Dhaalu"
+		"city": "MV28 Gaafu Dhaalu"
 	},
 	{
-		"city": "Gaafu Alifu"
+		"city": "MV27 Gaafu Alifu"
 	},
 	{
-		"city": "Alifu Dhaalu"
+		"city": "MV00 Alifu Dhaalu"
 	},
 	{
-		"city": "Kaafu"
+		"city": "MV26 Kaafu"
 	},
 	{
-		"city": "Alifu Alifu"
+		"city": "MV02 Alifu Alifu"
 	},
 	{
-		"city": "Baa"
+		"city": "MV20 Baa"
 	},
 	{
-		"city": "Lhaviyani"
+		"city": "MV03 Lhaviyani"
 	},
 	{
-		"city": "Raa"
+		"city": "MV13 Raa"
 	},
 	{
-		"city": "Shaviyani"
+		"city": "MV24 Shaviyani"
 	},
 	{
-		"city": "Laamu"
+		"city": "MV05 Laamu"
 	},
 	{
-		"city": "Thaa"
+		"city": "MV08 Thaa"
 	},
 	{
-		"city": "Dhaalu"
+		"city": "MV17 Dhaalu"
 	},
 	{
-		"city": "Meemu"
+		"city": "MV12 Meemu"
 	},
 	{
-		"city": "Faafu"
+		"city": "MV14 Faafu"
 	},
 	{
-		"city": "Vaavu"
+		"city": "MV04 Vaavu"
 	},
 	{
-		"city": "Malé"
+		"city": "MVMLE Malé"
 	},
 	{
-		"city": "Noonu"
+		"city": "MV25 Noonu"
 	},
 	{
-		"city": "Haa Dhaalu"
+		"city": "MV23 Haa Dhaalu"
 	},
 	{
-		"city": "Haa Alifu"
+		"city": "MV07 Haa Alifu"
 	},
 	{
-		"city": "Davao"
+		"city": "PH11 Davao"
 	},
 	{
-		"city": "Caraga"
+		"city": "PH13 Caraga"
 	},
 	{
-		"city": "Northern Mindanao"
+		"city": "PH10 Northern Mindanao"
 	},
 	{
-		"city": "Autonomous Region in Muslim Mindanao"
+		"city": "PH14 Autonomous Region in Muslim Mindanao"
 	},
 	{
-		"city": "Zamboanga Peninsula"
+		"city": "PH09 Zamboanga Peninsula"
 	},
 	{
-		"city": "Mimaropa"
+		"city": "PH41 Mimaropa"
 	},
 	{
-		"city": "Calabarzon"
+		"city": "PH40 Calabarzon"
 	},
 	{
-		"city": "Eastern Visayas"
+		"city": "PH08 Eastern Visayas"
 	},
 	{
-		"city": "Bicol"
+		"city": "PH05 Bicol"
 	},
 	{
-		"city": "Central Luzon"
+		"city": "PH03 Central Luzon"
 	},
 	{
-		"city": "Cagayan Valley"
+		"city": "PH02 Cagayan Valley"
 	},
 	{
-		"city": "National Capital Region"
+		"city": "PH00 National Capital Region"
 	},
 	{
-		"city": "Cordillera Administrative Region"
+		"city": "PH15 Cordillera Administrative Region"
 	},
 	{
-		"city": "Ilocos"
+		"city": "PH01 Ilocos"
 	},
 	{
-		"city": "Central Visayas"
+		"city": "PH07 Central Visayas"
 	},
 	{
-		"city": "Western Visayas"
+		"city": "PH06 Western Visayas"
 	},
 	{
-		"city": "Soccsksargen"
+		"city": "PH12 Soccsksargen"
 	},
 	{
-		"city": "Guam"
+		"city": "GU Guam"
 	},
 	{
-		"city": "Peleliu"
+		"city": "PW350 Peleliu"
 	},
 	{
-		"city": "Koror"
+		"city": "PW150 Koror"
 	},
 	{
-		"city": "Ngeremlengui"
+		"city": "PW227 Ngeremlengui"
 	},
 	{
-		"city": "Ngatpang"
+		"city": "PW224 Ngatpang"
 	},
 	{
-		"city": "Aimeliik"
+		"city": "PW002 Aimeliik"
 	},
 	{
-		"city": "Airai"
+		"city": "PW004 Airai"
 	},
 	{
-		"city": "Ngchesar"
+		"city": "PW226 Ngchesar"
 	},
 	{
-		"city": "Melekeok"
+		"city": "PW212 Melekeok"
 	},
 	{
-		"city": "Ngiwal"
+		"city": "PW228 Ngiwal"
 	},
 	{
-		"city": "Ngaraard"
+		"city": "PW214 Ngaraard"
 	},
 	{
-		"city": "Ngarchelong"
+		"city": "PW218 Ngarchelong"
 	},
 	{
-		"city": "Ngardmau"
+		"city": "PW222 Ngardmau"
 	},
 	{
-		"city": "Hatobohei"
+		"city": "PW050 Hatobohei"
 	},
 	{
-		"city": "Sonsorol"
+		"city": "PW370 Sonsorol"
 	},
 	{
-		"city": "Angaur"
+		"city": "PW010 Angaur"
 	},
 	{
-		"city": "Kayangel"
+		"city": "PW100 Kayangel"
 	},
 	{
-		"city": "Sabah"
+		"city": "MY12 Sabah"
 	},
 	{
-		"city": "Perlis"
+		"city": "MY09 Perlis"
 	},
 	{
-		"city": "Kedah"
+		"city": "MY02 Kedah"
 	},
 	{
-		"city": "Kelantan"
+		"city": "MY03 Kelantan"
 	},
 	{
-		"city": "Perak"
+		"city": "MY08 Perak"
 	},
 	{
-		"city": "Sarawak"
+		"city": "MY13 Sarawak"
 	},
 	{
-		"city": "Pulau Pinang"
+		"city": "MY07 Pulau Pinang"
 	},
 	{
-		"city": "Selangor"
+		"city": "MY10 Selangor"
 	},
 	{
-		"city": "Negeri Sembilan"
+		"city": "MY05 Negeri Sembilan"
 	},
 	{
-		"city": "Melaka"
+		"city": "MY04 Melaka"
 	},
 	{
-		"city": "Johor"
+		"city": "MY01 Johor"
 	},
 	{
-		"city": "Pahang"
+		"city": "MY06 Pahang"
 	},
 	{
-		"city": "Terengganu"
+		"city": "MY11 Terengganu"
 	},
 	{
-		"city": "Labuan"
+		"city": "MY15 Labuan"
 	},
 	{
-		"city": "Kuala Lumpur"
+		"city": "MY14 Kuala Lumpur"
 	},
 	{
-		"city": "Putrajaya"
+		"city": "MY16 Putrajaya"
 	},
 	{
-		"city": "South West"
+		"city": "SG05 South West"
 	},
 	{
-		"city": "Central Singapore"
+		"city": "SG01 Central Singapore"
 	},
 	{
-		"city": "South East"
+		"city": "SG04 South East"
 	},
 	{
-		"city": "North East"
+		"city": "SG02 North East"
 	},
 	{
-		"city": "North West"
+		"city": "SG03 North West"
 	},
 	{
-		"city": "Temburong"
+		"city": "BNTE Temburong"
 	},
 	{
-		"city": "Brunei and Muara"
+		"city": "BNBM Brunei and Muara"
 	},
 	{
-		"city": "Tutong"
+		"city": "BNTU Tutong"
 	},
 	{
-		"city": "Belait"
+		"city": "BNBE Belait"
 	},
 	{
-		"city": "North Kalimantan"
+		"city": "IDKU North Kalimantan"
 	},
 	{
-		"city": "Nusa Tenggara Timur"
+		"city": "IDNT Nusa Tenggara Timur"
 	},
 	{
-		"city": "Kalimantan Barat"
+		"city": "IDKB Kalimantan Barat"
 	},
 	{
-		"city": "Papua"
+		"city": "IDPA Papua"
 	},
 	{
-		"city": "Jawa Timur"
+		"city": "IDJI Jawa Timur"
 	},
 	{
-		"city": "Maluku"
+		"city": "IDMA Maluku"
 	},
 	{
-		"city": "Nusa Tenggara Barat"
+		"city": "IDNB Nusa Tenggara Barat"
 	},
 	{
-		"city": "Sulawesi Selatan"
+		"city": "IDSN Sulawesi Selatan"
 	},
 	{
-		"city": "Jawa Tengah"
+		"city": "IDJT Jawa Tengah"
 	},
 	{
-		"city": "Jawa Barat"
+		"city": "IDJB Jawa Barat"
 	},
 	{
-		"city": "Jakarta Raya"
+		"city": "IDJK Jakarta Raya"
 	},
 	{
-		"city": "Banten"
+		"city": "IDBT Banten"
 	},
 	{
-		"city": "Yogyakarta"
+		"city": "IDYO Yogyakarta"
 	},
 	{
-		"city": "Sulawesi Tenggara"
+		"city": "IDSG Sulawesi Tenggara"
 	},
 	{
-		"city": "Papua Barat"
+		"city": "IDPB Papua Barat"
 	},
 	{
-		"city": "Sulawesi Tengah"
+		"city": "IDST Sulawesi Tengah"
 	},
 	{
-		"city": "Maluku Utara"
+		"city": "IDMU Maluku Utara"
 	},
 	{
-		"city": "Kepulauan Riau"
+		"city": "IDKR Kepulauan Riau"
 	},
 	{
-		"city": "Riau"
+		"city": "IDRI Riau"
 	},
 	{
-		"city": "Gorontalo"
+		"city": "IDGO Gorontalo"
 	},
 	{
-		"city": "Sulawesi Utara"
+		"city": "IDSA Sulawesi Utara"
 	},
 	{
-		"city": "Sulawesi Barat"
+		"city": "IDSR Sulawesi Barat"
 	},
 	{
-		"city": "Jambi"
+		"city": "IDJA Jambi"
 	},
 	{
-		"city": "Sumatera Selatan"
+		"city": "IDSS Sumatera Selatan"
 	},
 	{
-		"city": "Lampung"
+		"city": "IDLA Lampung"
 	},
 	{
-		"city": "Bengkulu"
+		"city": "IDBE Bengkulu"
 	},
 	{
-		"city": "Sumatera Barat"
+		"city": "IDSB Sumatera Barat"
 	},
 	{
-		"city": "Sumatera Utara"
+		"city": "IDSU Sumatera Utara"
 	},
 	{
-		"city": "Aceh"
+		"city": "IDAC Aceh"
 	},
 	{
-		"city": "Kalimantan Tengah"
+		"city": "IDKT Kalimantan Tengah"
 	},
 	{
-		"city": "Kalimantan Selatan"
+		"city": "IDKS Kalimantan Selatan"
 	},
 	{
-		"city": "Bali"
+		"city": "IDBA Bali"
 	},
 	{
-		"city": "Bangka-Belitung"
+		"city": "IDBB Bangka-Belitung"
 	},
 	{
-		"city": "Kalimantan Timur"
+		"city": "IDKI Kalimantan Timur"
 	},
 	{
-		"city": "Autonomous Region of Bougainville"
+		"city": "PGNSB Autonomous Region of Bougainville"
 	},
 	{
-		"city": "Central Province"
+		"city": "PGCPM Central Province"
 	},
 	{
-		"city": "Chimbu (Simbu) Province"
+		"city": "PGCPK Chimbu (Simbu) Province"
 	},
 	{
-		"city": "East New Britain Province"
+		"city": "PGEBR East New Britain Province"
 	},
 	{
-		"city": "East Sepik Province"
+		"city": "PGESW East Sepik Province"
 	},
 	{
-		"city": "Eastern Highlands Province"
+		"city": "PGEHG Eastern Highlands Province"
 	},
 	{
-		"city": "Enga Province"
+		"city": "PGEPW Enga Province"
 	},
 	{
-		"city": "Gulf Province"
+		"city": "PGGPK Gulf Province"
 	},
 	{
-		"city": "Hela Province"
+		"city": "PGHLA Hela Province"
 	},
 	{
-		"city": "Jiwaka Province"
+		"city": "PGJWK Jiwaka Province"
 	},
 	{
-		"city": "Madang Province"
+		"city": "PGMPM Madang Province"
 	},
 	{
-		"city": "Manus Province"
+		"city": "PGMRL Manus Province"
 	},
 	{
-		"city": "Milne Bay Province"
+		"city": "PGMBA Milne Bay Province"
 	},
 	{
-		"city": "Morobe Province"
+		"city": "PGMPL Morobe Province"
 	},
 	{
-		"city": "National Capital District"
+		"city": "PGNCD National Capital District"
 	},
 	{
-		"city": "New Ireland Province"
+		"city": "PGNIK New Ireland Province"
 	},
 	{
-		"city": "Northern (Oro) Province"
+		"city": "PGNPP Northern (Oro) Province"
 	},
 	{
-		"city": "Southern Highlands Province"
+		"city": "PGSHM Southern Highlands Province"
 	},
 	{
-		"city": "West New Britain Province"
+		"city": "PGWBK West New Britain Province"
 	},
 	{
-		"city": "West Sepik (Sandaun) Province"
+		"city": "PGSAN West Sepik (Sandaun) Province"
 	},
 	{
-		"city": "Western Highlands Province"
+		"city": "PGWHM Western Highlands Province"
 	},
 	{
-		"city": "Western Province"
+		"city": "PGWPD Western Province"
 	},
 	{
-		"city": "Kagoshima"
+		"city": "JP46 Kagoshima"
 	},
 	{
-		"city": "Ōita"
+		"city": "JP44 Ōita"
 	},
 	{
-		"city": "Fukuoka"
+		"city": "JP40 Fukuoka"
 	},
 	{
-		"city": "Saga"
+		"city": "JP41 Saga"
 	},
 	{
-		"city": "Nagasaki"
+		"city": "JP42 Nagasaki"
 	},
 	{
-		"city": "Kumamoto"
+		"city": "JP43 Kumamoto"
 	},
 	{
-		"city": "Miyazaki"
+		"city": "JP45 Miyazaki"
 	},
 	{
-		"city": "Tokushima"
+		"city": "JP36 Tokushima"
 	},
 	{
-		"city": "Kagawa"
+		"city": "JP37 Kagawa"
 	},
 	{
-		"city": "Ehime"
+		"city": "JP38 Ehime"
 	},
 	{
-		"city": "Kōchi"
+		"city": "JP39 Kōchi"
 	},
 	{
-		"city": "Shimane"
+		"city": "JP32 Shimane"
 	},
 	{
-		"city": "Yamaguchi"
+		"city": "JP35 Yamaguchi"
 	},
 	{
-		"city": "Tottori"
+		"city": "JP31 Tottori"
 	},
 	{
-		"city": "Hyōgo"
+		"city": "JP28 Hyōgo"
 	},
 	{
-		"city": "Kyōto"
+		"city": "JP26 Kyōto"
 	},
 	{
-		"city": "Fukui"
+		"city": "JP18 Fukui"
 	},
 	{
-		"city": "Ishikawa"
+		"city": "JP17 Ishikawa"
 	},
 	{
-		"city": "Toyama"
+		"city": "JP16 Toyama"
 	},
 	{
-		"city": "Niigata"
+		"city": "JP15 Niigata"
 	},
 	{
-		"city": "Yamagata"
+		"city": "JP06 Yamagata"
 	},
 	{
-		"city": "Akita"
+		"city": "JP05 Akita"
 	},
 	{
-		"city": "Aomori"
+		"city": "JP02 Aomori"
 	},
 	{
-		"city": "Iwate"
+		"city": "JP03 Iwate"
 	},
 	{
-		"city": "Miyagi"
+		"city": "JP04 Miyagi"
 	},
 	{
-		"city": "Fukushima"
+		"city": "JP07 Fukushima"
 	},
 	{
-		"city": "Ibaraki"
+		"city": "JP08 Ibaraki"
 	},
 	{
-		"city": "Chiba"
+		"city": "JP12 Chiba"
 	},
 	{
-		"city": "Tokyo"
+		"city": "JP13 Tokyo"
 	},
 	{
-		"city": "Kanagawa"
+		"city": "JP14 Kanagawa"
 	},
 	{
-		"city": "Shizuoka"
+		"city": "JP22 Shizuoka"
 	},
 	{
-		"city": "Aichi"
+		"city": "JP23 Aichi"
 	},
 	{
-		"city": "Mie"
+		"city": "JP24 Mie"
 	},
 	{
-		"city": "Wakayama"
+		"city": "JP30 Wakayama"
 	},
 	{
-		"city": "Ōsaka"
+		"city": "JP27 Ōsaka"
 	},
 	{
-		"city": "Okayama"
+		"city": "JP33 Okayama"
 	},
 	{
-		"city": "Hiroshima"
+		"city": "JP34 Hiroshima"
 	},
 	{
-		"city": "Hokkaidō"
+		"city": "JP01 Hokkaidō"
 	},
 	{
-		"city": "Okinawa"
+		"city": "JP47 Okinawa"
 	},
 	{
-		"city": "Gunma"
+		"city": "JP10 Gunma"
 	},
 	{
-		"city": "Nagano"
+		"city": "JP20 Nagano"
 	},
 	{
-		"city": "Tochigi"
+		"city": "JP09 Tochigi"
 	},
 	{
-		"city": "Gifu"
+		"city": "JP21 Gifu"
 	},
 	{
-		"city": "Shiga"
+		"city": "JP25 Shiga"
 	},
 	{
-		"city": "Saitama"
+		"city": "JP11 Saitama"
 	},
 	{
-		"city": "Yamanashi"
+		"city": "JP19 Yamanashi"
 	},
 	{
-		"city": "Nara"
+		"city": "JP29 Nara"
 	},
 	{
-		"city": "Gangwon"
+		"city": "KR42 Gangwon"
 	},
 	{
-		"city": "Gyeonggi"
+		"city": "KR41 Gyeonggi"
 	},
 	{
-		"city": "South Chungcheong"
+		"city": "KR44 South Chungcheong"
 	},
 	{
-		"city": "Incheon"
+		"city": "KR28 Incheon"
 	},
 	{
-		"city": "North Jeolla"
+		"city": "KR45 North Jeolla"
 	},
 	{
-		"city": "South Jeolla"
+		"city": "KR46 South Jeolla"
 	},
 	{
-		"city": "South Gyeongsang"
+		"city": "KR48 South Gyeongsang"
 	},
 	{
-		"city": "Busan"
+		"city": "KR26 Busan"
 	},
 	{
-		"city": "Ulsan"
+		"city": "KR31 Ulsan"
 	},
 	{
-		"city": "North Gyeongsang"
+		"city": "KR47 North Gyeongsang"
 	},
 	{
-		"city": "Jeju"
+		"city": "KR49 Jeju"
 	},
 	{
-		"city": "Seoul"
+		"city": "KR11 Seoul"
 	},
 	{
-		"city": "Daejeon"
+		"city": "KR30 Daejeon"
 	},
 	{
-		"city": "Sejong"
+		"city": "KR50 Sejong"
 	},
 	{
-		"city": "North Chungcheong"
+		"city": "KR43 North Chungcheong"
 	},
 	{
-		"city": "Gwangju"
+		"city": "KR29 Gwangju"
 	},
 	{
-		"city": "Daegu"
+		"city": "KR27 Daegu"
 	},
 	{
-		"city": "Jagang"
+		"city": "KP04 Jagang"
 	},
 	{
-		"city": "Kangwon"
+		"city": "KP07 Kangwon"
 	},
 	{
-		"city": "Nampo"
+		"city": "KP14 Nampo"
 	},
 	{
-		"city": "North Hamgyong"
+		"city": "KP09 North Hamgyong"
 	},
 	{
-		"city": "North Hwanghae"
+		"city": "KP06 North Hwanghae"
 	},
 	{
-		"city": "North Pyongan"
+		"city": "KP03 North Pyongan"
 	},
 	{
-		"city": "Pyongyang"
+		"city": "KP01 Pyongyang"
 	},
 	{
-		"city": "Ryanggang"
+		"city": "KP10 Ryanggang"
 	},
 	{
-		"city": "South Hamgyong"
+		"city": "KP08 South Hamgyong"
 	},
 	{
-		"city": "South Hwanghae"
+		"city": "KP05 South Hwanghae"
 	},
 	{
-		"city": "South Pyongan"
+		"city": "KP02 South Pyongan"
 	},
 	{
-		"city": "Rason"
+		"city": "KP13 Rason"
 	},
 	{
-		"city": "Dornod"
+		"city": "MN061 Dornod"
 	},
 	{
-		"city": "Bayan-Ölgiy"
+		"city": "MN071 Bayan-Ölgiy"
 	},
 	{
-		"city": "Hovd"
+		"city": "MN043 Hovd"
 	},
 	{
-		"city": "Sühbaatar"
+		"city": "MN051 Sühbaatar"
 	},
 	{
-		"city": "Dornogovi"
+		"city": "MN063 Dornogovi"
 	},
 	{
-		"city": "Govi-Altay"
+		"city": "MN065 Govi-Altay"
 	},
 	{
-		"city": "Bayanhongor"
+		"city": "MN069 Bayanhongor"
 	},
 	{
-		"city": "Ömnögovi"
+		"city": "MN053 Ömnögovi"
 	},
 	{
-		"city": "Hövsgöl"
+		"city": "MN041 Hövsgöl"
 	},
 	{
-		"city": "Bulgan"
+		"city": "MN067 Bulgan"
 	},
 	{
-		"city": "Uvs"
+		"city": "MN046 Uvs"
 	},
 	{
-		"city": "Selenge"
+		"city": "MN049 Selenge"
 	},
 	{
-		"city": "Dzavhan"
+		"city": "MN057 Dzavhan"
 	},
 	{
-		"city": "Hentiy"
+		"city": "MN039 Hentiy"
 	},
 	{
-		"city": "Darhan-Uul"
+		"city": "MN037 Darhan-Uul"
 	},
 	{
-		"city": "Töv"
+		"city": "MN047 Töv"
 	},
 	{
-		"city": "Arhangay"
+		"city": "MN073 Arhangay"
 	},
 	{
-		"city": "Orhon"
+		"city": "MN035 Orhon"
 	},
 	{
-		"city": "Dundgovi"
+		"city": "MN059 Dundgovi"
 	},
 	{
-		"city": "Övörhangay"
+		"city": "MN055 Övörhangay"
 	},
 	{
-		"city": "Govĭ-Sümber"
+		"city": "MN064 Govĭ-Sümber"
 	},
 	{
-		"city": "Ulaanbaatar"
+		"city": "MN1 Ulaanbaatar"
 	},
 	{
-		"city": "Badakhshan"
+		"city": "AFBDS Badakhshan"
 	},
 	{
-		"city": "Takhar"
+		"city": "AFTAK Takhar"
 	},
 	{
-		"city": "Kunduz"
+		"city": "AFKDZ Kunduz"
 	},
 	{
-		"city": "Balkh"
+		"city": "AFBAL Balkh"
 	},
 	{
-		"city": "Jawzjan"
+		"city": "AFJOW Jawzjan"
 	},
 	{
-		"city": "Faryab"
+		"city": "AFFYB Faryab"
 	},
 	{
-		"city": "Badghis"
+		"city": "AFBDG Badghis"
 	},
 	{
-		"city": "Hirat"
+		"city": "AFHER Hirat"
 	},
 	{
-		"city": "Nimroz"
+		"city": "AFNIM Nimroz"
 	},
 	{
-		"city": "Farah"
+		"city": "AFFRA Farah"
 	},
 	{
-		"city": "Kunar"
+		"city": "AFKNR Kunar"
 	},
 	{
-		"city": "Nuristan"
+		"city": "AFNUR Nuristan"
 	},
 	{
-		"city": "Nangarhar"
+		"city": "AFNAN Nangarhar"
 	},
 	{
-		"city": "Khost"
+		"city": "AFKHO Khost"
 	},
 	{
-		"city": "Paktya"
+		"city": "AFPKA Paktya"
 	},
 	{
-		"city": "Paktika"
+		"city": "AFPIA Paktika"
 	},
 	{
-		"city": "Zabul"
+		"city": "AFZAB Zabul"
 	},
 	{
-		"city": "Kandahar"
+		"city": "AFKAN Kandahar"
 	},
 	{
-		"city": "Hilmand"
+		"city": "AFHEL Hilmand"
 	},
 	{
-		"city": "Uruzgan"
+		"city": "AFURU Uruzgan"
 	},
 	{
-		"city": "Ghazni"
+		"city": "AFGHA Ghazni"
 	},
 	{
-		"city": "Panjshayr"
+		"city": "AFPAN Panjshayr"
 	},
 	{
-		"city": "Kabul"
+		"city": "AFKAB Kabul"
 	},
 	{
-		"city": "Laghman"
+		"city": "AFLAG Laghman"
 	},
 	{
-		"city": "Logar"
+		"city": "AFLOG Logar"
 	},
 	{
-		"city": "Kapisa"
+		"city": "AFKAP Kapisa"
 	},
 	{
-		"city": "Wardak"
+		"city": "AFWAR Wardak"
 	},
 	{
-		"city": "Bamyan"
+		"city": "AFBAM Bamyan"
 	},
 	{
-		"city": "Parwan"
+		"city": "AFPAR Parwan"
 	},
 	{
-		"city": "Sari Pul"
+		"city": "AFSAR Sari Pul"
 	},
 	{
-		"city": "Ghor"
+		"city": "AFGHO Ghor"
 	},
 	{
-		"city": "Baghlan"
+		"city": "AFBGL Baghlan"
 	},
 	{
-		"city": "Samangan"
+		"city": "AFSAM Samangan"
 	},
 	{
-		"city": "Daykundi"
+		"city": "AFDAY Daykundi"
 	},
 	{
-		"city": "West Azarbaijan"
+		"city": "IR02 West Azarbaijan"
 	},
 	{
-		"city": "East Azarbaijan"
+		"city": "IR01 East Azarbaijan"
 	},
 	{
-		"city": "Ardebil"
+		"city": "IR03 Ardebil"
 	},
 	{
-		"city": "Gilan"
+		"city": "IR19 Gilan"
 	},
 	{
-		"city": "Kordestan"
+		"city": "IR16 Kordestan"
 	},
 	{
-		"city": "Kermanshah"
+		"city": "IR17 Kermanshah"
 	},
 	{
-		"city": "Ilam"
+		"city": "IR05 Ilam"
 	},
 	{
-		"city": "Khuzestan"
+		"city": "IR10 Khuzestan"
 	},
 	{
-		"city": "North Khorasan"
+		"city": "IR28 North Khorasan"
 	},
 	{
-		"city": "Golestan"
+		"city": "IR27 Golestan"
 	},
 	{
-		"city": "Razavi Khorasan"
+		"city": "IR30 Razavi Khorasan"
 	},
 	{
-		"city": "South Khorasan"
+		"city": "IR29 South Khorasan"
 	},
 	{
-		"city": "Sistan and Baluchestan"
+		"city": "IR13 Sistan and Baluchestan"
 	},
 	{
-		"city": "Bushehr"
+		"city": "IR06 Bushehr"
 	},
 	{
-		"city": "Hormozgan"
+		"city": "IR23 Hormozgan"
 	},
 	{
-		"city": "Mazandaran"
+		"city": "IR21 Mazandaran"
 	},
 	{
-		"city": "Semnan"
+		"city": "IR12 Semnan"
 	},
 	{
-		"city": "Zanjan"
+		"city": "IR11 Zanjan"
 	},
 	{
-		"city": "Qazvin"
+		"city": "IR28 Qazvin"
 	},
 	{
-		"city": "Markazi"
+		"city": "IR22 Markazi"
 	},
 	{
-		"city": "Esfahan"
+		"city": "IR04 Esfahan"
 	},
 	{
-		"city": "Chahar Mahall and Bakhtiari"
+		"city": "IR08 Chahar Mahall and Bakhtiari"
 	},
 	{
-		"city": "Kohgiluyeh and Buyer Ahmad"
+		"city": "IR18 Kohgiluyeh and Buyer Ahmad"
 	},
 	{
-		"city": "Fars"
+		"city": "IR14 Fars"
 	},
 	{
-		"city": "Kerman"
+		"city": "IR15 Kerman"
 	},
 	{
-		"city": "Hamadan"
+		"city": "IR24 Hamadan"
 	},
 	{
-		"city": "Lorestan"
+		"city": "IR20 Lorestan"
 	},
 	{
-		"city": "Yazd"
+		"city": "IR25 Yazd"
 	},
 	{
-		"city": "Qom"
+		"city": "IR26 Qom"
 	},
 	{
-		"city": "Tehran"
+		"city": "IR07 Tehran"
 	},
 	{
-		"city": "Alborz"
+		"city": "IR09 Alborz"
 	},
 	{
-		"city": "Leninabad"
+		"city": "TJSU Leninabad"
 	},
 	{
-		"city": "Tadzhikistan Territories"
+		"city": "TJRA Tadzhikistan Territories"
 	},
 	{
-		"city": "Gorno-Badakhshan"
+		"city": "TJGB Gorno-Badakhshan"
 	},
 	{
-		"city": "Khatlon"
+		"city": "TJKT Khatlon"
 	},
 	{
-		"city": "Dushanbe"
+		"city": "TJDU Dushanbe"
 	},
 	{
-		"city": "Batken"
+		"city": "KGB Batken"
 	},
 	{
-		"city": "Bishkek (city)"
+		"city": "KGGB Bishkek (city)"
 	},
 	{
-		"city": "Chui"
+		"city": "KGC Chui"
 	},
 	{
-		"city": "Issyk-Kul"
+		"city": "KGY Issyk-Kul"
 	},
 	{
-		"city": "Jalal-Abad"
+		"city": "KGJ Jalal-Abad"
 	},
 	{
-		"city": "Naryn"
+		"city": "KGN Naryn"
 	},
 	{
-		"city": "Osh"
+		"city": "KGO Osh"
 	},
 	{
-		"city": "Osh (city)"
+		"city": "KGGO Osh (city)"
 	},
 	{
-		"city": "Talas"
+		"city": "KGT Talas"
 	},
 	{
-		"city": "Daşoguz Region"
+		"city": "TMD Daşoguz Region"
 	},
 	{
-		"city": "Lebap Region"
+		"city": "TML Lebap Region"
 	},
 	{
-		"city": "Mary Region"
+		"city": "TMM Mary Region"
 	},
 	{
-		"city": "Ahal Region"
+		"city": "TMA Ahal Region"
 	},
 	{
-		"city": "Balkan Region"
+		"city": "TMB Balkan Region"
 	},
 	{
-		"city": "Ashgabat"
+		"city": "TMS Ashgabat"
 	},
 	{
-		"city": "Ferghana"
+		"city": "UZFA Ferghana"
 	},
 	{
-		"city": "Tashkent"
+		"city": "UZTO Tashkent"
 	},
 	{
-		"city": "Namangan"
+		"city": "UZNG Namangan"
 	},
 	{
-		"city": "Andijon"
+		"city": "UZAN Andijon"
 	},
 	{
-		"city": "Sirdaryo"
+		"city": "UZSI Sirdaryo"
 	},
 	{
-		"city": "Jizzakh"
+		"city": "UZJI Jizzakh"
 	},
 	{
-		"city": "Samarkand"
+		"city": "UZSA Samarkand"
 	},
 	{
-		"city": "Kashkadarya"
+		"city": "UZQA Kashkadarya"
 	},
 	{
-		"city": "Surkhandarya"
+		"city": "UZSU Surkhandarya"
 	},
 	{
-		"city": "Karakalpakstan"
+		"city": "UZQR Karakalpakstan"
 	},
 	{
-		"city": "Navoi"
+		"city": "UZNW Navoi"
 	},
 	{
-		"city": "Khorezm"
+		"city": "UZXO Khorezm"
 	},
 	{
-		"city": "Bukhoro"
+		"city": "UZBU Bukhoro"
 	},
 	{
-		"city": "Tashkent"
+		"city": "UZTK Tashkent"
 	},
 	{
-		"city": "Akmola"
+		"city": "KZ11 Akmola"
 	},
 	{
-		"city": "Aktobe"
+		"city": "KZ15 Aktobe"
 	},
 	{
-		"city": "Almaty"
+		"city": "KZ19 Almaty"
 	},
 	{
-		"city": "Almaty (city)"
+		"city": "KZ75 Almaty (city)"
 	},
 	{
-		"city": "Atyrau"
+		"city": "KZ23 Atyrau"
 	},
 	{
-		"city": "Abai"
+		"city": "KZ10 Abai"
 	},
 	{
-		"city": "Jambyl"
+		"city": "KZ31 Jambyl"
 	},
 	{
-		"city": "Ulytau"
+		"city": "KZ62 Ulytau"
 	},
 	{
-		"city": "Kostanay"
+		"city": "KZ39 Kostanay"
 	},
 	{
-		"city": "Kyzylorda"
+		"city": "KZ43 Kyzylorda"
 	},
 	{
-		"city": "Mangystau"
+		"city": "KZ47 Mangystau"
 	},
 	{
-		"city": "North Kazakhstan"
+		"city": "KZ59 North Kazakhstan"
 	},
 	{
-		"city": "Astana"
+		"city": "KZ71 Astana"
 	},
 	{
-		"city": "Pavlodar"
+		"city": "KZ55 Pavlodar"
 	},
 	{
-		"city": "Shymkent (city)"
+		"city": "KZ79 Shymkent (city)"
 	},
 	{
-		"city": "Turkestan"
+		"city": "KZ61 Turkestan"
 	},
 	{
-		"city": "West Kazakhstan"
+		"city": "KZ27 West Kazakhstan"
 	},
 	{
-		"city": "Karaganda"
+		"city": "KZ35 Karaganda"
 	},
 	{
-		"city": "Jetisu"
+		"city": "KZ33 Jetisu"
 	},
 	{
-		"city": "East Kazakhstan"
+		"city": "KZ63 East Kazakhstan"
 	}
 ]
