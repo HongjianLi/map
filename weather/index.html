@@ -18,7 +18,7 @@
 import * as echarts from 'https://cdn.jsdelivr.net/npm/echarts@6.1.0/dist/echarts.esm.min.js'
 //import util from './util.js';
 const urlParams = new URLSearchParams(window.location.search);
-const cityDir = urlParams.get('cityDir') ?? 'city'; // Can be eiher 'city' or 'county'
+const cityDir = urlParams.get('cityDir') ?? 'city'; // Can be eiher 'city' or 'county' or 'province'
 const mapName = '中国大陆';
 const geojson = await fetch(`../${cityDir === 'province' ? 'simplemaps' : `echarts-china-cities-js/geojson/${cityDir === 'city' ? 'shape-only' : 'shape-with-internal-borders'}`}/map.geojson`).then(res => res.json());
 echarts.registerMap(mapName, geojson);
