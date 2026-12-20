@@ -1,105 +1,138 @@
 [
     {
-        "city": "CNSN Shaanxi Province"
+        "city": "CNSN Shaanxi Province",
+		"code": "101110101"
     },
     {
-        "city": "CNSH Shanghai Municipality"
+        "city": "CNSH Shanghai Municipality",
+		"code": "101020100"
     },
     {
-        "city": "CNCQ Chongqing Municipality"
+        "city": "CNCQ Chongqing Municipality",
+		"code": "101040100"
     },
     {
-        "city": "CNZJ Zhejiang Province"
+        "city": "CNZJ Zhejiang Province",
+		"code": "101210101"
     },
     {
-        "city": "CNJX Jiangxi Province"
+        "city": "CNJX Jiangxi Province",
+		"code": "101240101"
     },
     {
-        "city": "CNYN Yunnan Province"
+        "city": "CNYN Yunnan Province",
+		"code": "101290101"
     },
     {
-        "city": "CNSD Shandong Province"
+        "city": "CNSD Shandong Province",
+		"code": "101120101"
     },
     {
-        "city": "CNLN Liaoning Province"
+        "city": "CNLN Liaoning Province",
+		"code": "101070101"
     },
     {
-        "city": "CNXZ Tibet Autonomous Region"
+        "city": "CNXZ Tibet Autonomous Region",
+		"code": "101140101"
     },
     {
-        "city": "CNGS Gansu province"
+        "city": "CNGS Gansu province",
+		"code": "101160101"
     },
     {
-        "city": "CNHK Hong Kong Special Administrative Region"
+        "city": "CNHK Hong Kong Special Administrative Region",
+		"code": "101320101"
     },
     {
-        "city": "CNQH Qinghai Province"
+        "city": "CNQH Qinghai Province",
+		"code": "101150101"
     },
     {
-        "city": "CNBJ Beijing Municipality"
+        "city": "CNBJ Beijing Municipality",
+		"code": "101010100"
     },
     {
-        "city": "CNMO Macao Special Administrative Region"
+        "city": "CNMO Macao Special Administrative Region",
+		"code": "101330101"
     },
     {
-        "city": "CNNM Inner Mongolia Autonomous Region"
+        "city": "CNNM Inner Mongolia Autonomous Region",
+		"code": "101080101"
     },
     {
-        "city": "CNHB Hubei Province"
+        "city": "CNHB Hubei Province",
+		"code": "101200101"
     },
     {
-        "city": "CNAH Anhui Province"
+        "city": "CNAH Anhui Province",
+		"code": "101220101"
     },
     {
-        "city": "CNGZ Guizhou Province"
+        "city": "CNGZ Guizhou Province",
+		"code": "101260101"
     },
     {
-        "city": "CNNX Ningxia Hui Autonomous Region"
+        "city": "CNNX Ningxia Hui Autonomous Region",
+		"code": "101170101"
     },
     {
-        "city": "CNJS Jiangsu Province"
+        "city": "CNJS Jiangsu Province",
+		"code": "101190101"
     },
     {
-        "city": "CNXJ Xinjiang Uygur Autonomous Region"
+        "city": "CNXJ Xinjiang Uygur Autonomous Region",
+		"code": "101130101"
     },
     {
-        "city": "CNSX Shanxi Province"
+        "city": "CNSX Shanxi Province",
+		"code": "101100101"
     },
     {
-        "city": "CNHN Hunan Province"
+        "city": "CNHN Hunan Province",
+		"code": "101250101"
     },
     {
-        "city": "CNSC Sichuan Province"
+        "city": "CNSC Sichuan Province",
+		"code": "101270101"
     },
     {
-        "city": "CNGX Guangxi Zhuang Autonomous Region"
+        "city": "CNGX Guangxi Zhuang Autonomous Region",
+		"code": "101300101"
     },
     {
-        "city": "CNJL Jilin Province"
+        "city": "CNJL Jilin Province",
+		"code": "101060101"
     },
     {
         "city": "CNTW Taiwan Province"
     },
     {
-        "city": "CNHE Hebei Province"
+        "city": "CNHE Hebei Province",
+		"code": "101090101"
     },
     {
-        "city": "CNTJ Tianjin Municipality"
+        "city": "CNTJ Tianjin Municipality",
+		"code": "101030100"
     },
     {
-        "city": "CNGD Guangdong Province"
+        "city": "CNGD Guangdong Province",
+		"code": "101280101"
     },
     {
-        "city": "CNFJ Fujian Province"
+        "city": "CNFJ Fujian Province",
+		"code": "101230101"
     },
     {
-        "city": "CNHL Heilongjiang Province"
+        "city": "CNHL Heilongjiang Province",
+		"code": "101050101"
     },
     {
-        "city": "CNHA Henan Province"
+        "city": "CNHA Henan Province",
+		"code": "101180101"
     },
     {
-        "city": "CNHI Hainan Province"
+        "city": "CNHI Hainan Province",
+		"code": "101310101"
     },
     {
         "city": "TWKIN Kinmen"
