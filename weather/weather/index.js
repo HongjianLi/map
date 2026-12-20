@@ -35,8 +35,8 @@ for (const codeArrElement of codeArr) {
 				if (handle) break;
 			}
 			const levelArr = (await page.$eval('div.crumbs.fl', el => el.innerText)).replaceAll('\n', '').split('>');
-			console.assert([3, 4].includes(levelArr.length), '[3, 4].includes(levelArr.length)');
 			if (cityDir === 'city') {
+				console.assert([3, 4].includes(levelArr.length), '[3, 4].includes(levelArr.length)');
 				console.assert(
 					levelArr[levelArr.length - 1] === '城区' ||
 					(levelArr[levelArr.length - 2] === '芜湖' && levelArr[levelArr.length - 1] === '湾沚') || // For 芜湖, its last level should be 城区. It seems weather.com.cn mistakenly set the last level to 湾沚.
@@ -44,7 +44,8 @@ for (const codeArrElement of codeArr) {
 				, levelArr);
 				const cityFromPage = levelArr.length === 3 && ['香港', '澳门', '重庆', '上海', '天津', '北京', '吉林'].includes(levelArr[1]) ? levelArr[1] : levelArr[2]; // cityFromPage is always in short form, i.e. not ending with '市', '区', '县'.
 				console.assert(city === cityFromPage || (city === '锡林郭勒盟' && cityFromPage === '锡林郭勒') || (city === '克孜勒苏' && cityFromPage === '克州'), `${city} !== ${cityFromPage}`);
-			} else {
+			} else if (cityDir === 'county') {
+				console.assert([3, 4].includes(levelArr.length), '[3, 4].includes(levelArr.length)');
 				const cityFromPage = levelArr[levelArr.length - 1];
 				console.assert(
 					(cityFromPage.startsWith(city)) || // This is the majority case.
@@ -52,6 +53,8 @@ for (const codeArrElement of codeArr) {
 					(cityFromPage === '宜宾县' && city === '叙州') || // 宜宾县 was renamed to 叙州区
 					(cityFromPage === '芜湖县' && city === '湾沚')    // 芜湖县 was renamed to 湾沚区
 				, `${city} !== ${cityFromPage}`);
+			} else {
+				console.assert([2].includes(levelArr.length), '[2].includes(levelArr.length)');
 			}
 			const c7dul = await page.$('.c7d ul');
 			if (await c7dul.isHidden()) {
