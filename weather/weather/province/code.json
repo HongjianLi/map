@@ -1151,6 +1151,73 @@
         "city": "Mahanuvara"
     },
     {
+        "city": "Addu"
+    },
+    {
+        "city": "Gnaviyani"
+    },
+    {
+        "city": "Gaafu Dhaalu",
+        "code": "157050100"
+    },
+    {
+        "city": "Gaafu Alifu"
+    },
+    {
+        "city": "Alifu Dhaalu"
+    },
+    {
+        "city": "Kaafu"
+    },
+    {
+        "city": "Alifu Alifu"
+    },
+    {
+        "city": "Baa"
+    },
+    {
+        "city": "Lhaviyani"
+    },
+    {
+        "city": "Raa"
+    },
+    {
+        "city": "Shaviyani"
+    },
+    {
+        "city": "Laamu",
+        "code": "157040100"
+    },
+    {
+        "city": "Thaa"
+    },
+    {
+        "city": "Dhaalu"
+    },
+    {
+        "city": "Meemu"
+    },
+    {
+        "city": "Faafu"
+    },
+    {
+        "city": "Vaavu"
+    },
+    {
+        "city": "Malé",
+        "code": "157030100"
+    },
+    {
+        "city": "Noonu"
+    },
+    {
+        "city": "Haa Dhaalu",
+        "code": "157020100"
+    },
+    {
+        "city": "Haa Alifu"
+    },
+    {
         "city": "Davao",
         "code": "136640100"
     },
@@ -1210,6 +1277,57 @@
     },
     {
         "city": "Soccsksargen"
+    },
+    {
+        "city": "Guam"
+    },
+    {
+        "city": "Peleliu"
+    },
+    {
+        "city": "Koror"
+    },
+    {
+        "city": "Ngeremlengui"
+    },
+    {
+        "city": "Ngatpang"
+    },
+    {
+        "city": "Aimeliik"
+    },
+    {
+        "city": "Airai"
+    },
+    {
+        "city": "Ngchesar"
+    },
+    {
+        "city": "Melekeok"
+    },
+    {
+        "city": "Ngiwal"
+    },
+    {
+        "city": "Ngaraard"
+    },
+    {
+        "city": "Ngarchelong"
+    },
+    {
+        "city": "Ngardmau"
+    },
+    {
+        "city": "Hatobohei"
+    },
+    {
+        "city": "Sonsorol"
+    },
+    {
+        "city": "Angaur"
+    },
+    {
+        "city": "Kayangel"
     },
     {
         "city": "Sabah",
@@ -1402,6 +1520,73 @@
     },
     {
         "city": "Kalimantan Timur"
+    },
+    {
+        "city": "Autonomous Region of Bougainville"
+    },
+    {
+        "city": "Central Province"
+    },
+    {
+        "city": "Chimbu (Simbu) Province"
+    },
+    {
+        "city": "East New Britain Province"
+    },
+    {
+        "city": "East Sepik Province"
+    },
+    {
+        "city": "Eastern Highlands Province"
+    },
+    {
+        "city": "Enga Province"
+    },
+    {
+        "city": "Gulf Province"
+    },
+    {
+        "city": "Hela Province"
+    },
+    {
+        "city": "Jiwaka Province"
+    },
+    {
+        "city": "Madang Province"
+    },
+    {
+        "city": "Manus Province"
+    },
+    {
+        "city": "Milne Bay Province"
+    },
+    {
+        "city": "Morobe Province"
+    },
+    {
+        "city": "National Capital District",
+        "code": "607010100"
+    },
+    {
+        "city": "New Ireland Province"
+    },
+    {
+        "city": "Northern (Oro) Province"
+    },
+    {
+        "city": "Southern Highlands Province"
+    },
+    {
+        "city": "West New Britain Province"
+    },
+    {
+        "city": "West Sepik (Sandaun) Province"
+    },
+    {
+        "city": "Western Highlands Province"
+    },
+    {
+        "city": "Western Province"
     },
     {
         "city": "Kagoshima"
@@ -1708,5 +1893,369 @@
     {
         "city": "Ulaanbaatar",
         "code": "132010100"
+    },
+    {
+        "city": "Badakhshan"
+    },
+    {
+        "city": "Takhar"
+    },
+    {
+        "city": "Kunduz"
+    },
+    {
+        "city": "Balkh"
+    },
+    {
+        "city": "Jawzjan"
+    },
+    {
+        "city": "Faryab"
+    },
+    {
+        "city": "Badghis"
+    },
+    {
+        "city": "Hirat"
+    },
+    {
+        "city": "Nimroz"
+    },
+    {
+        "city": "Farah"
+    },
+    {
+        "city": "Kunar"
+    },
+    {
+        "city": "Nuristan"
+    },
+    {
+        "city": "Nangarhar"
+    },
+    {
+        "city": "Khost"
+    },
+    {
+        "city": "Paktya"
+    },
+    {
+        "city": "Paktika"
+    },
+    {
+        "city": "Zabul"
+    },
+    {
+        "city": "Kandahar"
+    },
+    {
+        "city": "Hilmand"
+    },
+    {
+        "city": "Uruzgan"
+    },
+    {
+        "city": "Ghazni"
+    },
+    {
+        "city": "Panjshayr"
+    },
+    {
+        "city": "Kabul",
+        "code": "155260100"
+    },
+    {
+        "city": "Laghman"
+    },
+    {
+        "city": "Logar"
+    },
+    {
+        "city": "Kapisa"
+    },
+    {
+        "city": "Wardak"
+    },
+    {
+        "city": "Bamyan"
+    },
+    {
+        "city": "Parwan"
+    },
+    {
+        "city": "Sari Pul"
+    },
+    {
+        "city": "Ghor"
+    },
+    {
+        "city": "Baghlan"
+    },
+    {
+        "city": "Samangan"
+    },
+    {
+        "city": "Daykundi"
+    },
+    {
+        "city": "West Azarbaijan"
+    },
+    {
+        "city": "East Azarbaijan"
+    },
+    {
+        "city": "Ardebil"
+    },
+    {
+        "city": "Gilan"
+    },
+    {
+        "city": "Kordestan"
+    },
+    {
+        "city": "Kermanshah"
+    },
+    {
+        "city": "Ilam"
+    },
+    {
+        "city": "Khuzestan"
+    },
+    {
+        "city": "North Khorasan"
+    },
+    {
+        "city": "Golestan"
+    },
+    {
+        "city": "Razavi Khorasan"
+    },
+    {
+        "city": "South Khorasan"
+    },
+    {
+        "city": "Sistan and Baluchestan"
+    },
+    {
+        "city": "Bushehr"
+    },
+    {
+        "city": "Hormozgan"
+    },
+    {
+        "city": "Mazandaran"
+    },
+    {
+        "city": "Semnan"
+    },
+    {
+        "city": "Zanjan"
+    },
+    {
+        "city": "Qazvin"
+    },
+    {
+        "city": "Markazi"
+    },
+    {
+        "city": "Esfahan"
+    },
+    {
+        "city": "Chahar Mahall and Bakhtiari"
+    },
+    {
+        "city": "Kohgiluyeh and Buyer Ahmad"
+    },
+    {
+        "city": "Fars"
+    },
+    {
+        "city": "Kerman"
+    },
+    {
+        "city": "Hamadan"
+    },
+    {
+        "city": "Lorestan"
+    },
+    {
+        "city": "Yazd"
+    },
+    {
+        "city": "Qom"
+    },
+    {
+        "city": "Tehran",
+        "code": "112010100"
+    },
+    {
+        "city": "Alborz"
+    },
+    {
+        "city": "Leninabad"
+    },
+    {
+        "city": "Tadzhikistan Territories"
+    },
+    {
+        "city": "Gorno-Badakhshan"
+    },
+    {
+        "city": "Khatlon"
+    },
+    {
+        "city": "Dushanbe",
+        "code": "156100100"
+    },
+    {
+        "city": "Batken"
+    },
+    {
+        "city": "Bishkek (city)",
+        "code": "144010100"
+    },
+    {
+        "city": "Chui"
+    },
+    {
+        "city": "Issyk-Kul"
+    },
+    {
+        "city": "Jalal-Abad"
+    },
+    {
+        "city": "Naryn"
+    },
+    {
+        "city": "Osh"
+    },
+    {
+        "city": "Osh (city)"
+    },
+    {
+        "city": "Talas"
+    },
+    {
+        "city": "Daşoguz Region"
+    },
+    {
+        "city": "Lebap Region"
+    },
+    {
+        "city": "Mary Region"
+    },
+    {
+        "city": "Ahal Region"
+    },
+    {
+        "city": "Balkan Region"
+    },
+    {
+        "city": "Ashgabat",
+        "code": "140010100"
+    },
+    {
+        "city": "Ferghana"
+    },
+    {
+        "city": "Tashkent",
+        "code": "115010100"
+    },
+    {
+        "city": "Namangan"
+    },
+    {
+        "city": "Andijon"
+    },
+    {
+        "city": "Sirdaryo"
+    },
+    {
+        "city": "Jizzakh"
+    },
+    {
+        "city": "Samarkand"
+    },
+    {
+        "city": "Kashkadarya"
+    },
+    {
+        "city": "Surkhandarya"
+    },
+    {
+        "city": "Karakalpakstan"
+    },
+    {
+        "city": "Navoi"
+    },
+    {
+        "city": "Khorezm"
+    },
+    {
+        "city": "Bukhoro"
+    },
+    {
+        "city": "Tashkent"
+    },
+    {
+        "city": "Akmola"
+    },
+    {
+        "city": "Aktobe"
+    },
+    {
+        "city": "Almaty"
+    },
+    {
+        "city": "Almaty (city)",
+        "code": "130600100"
+    },
+    {
+        "city": "Atyrau"
+    },
+    {
+        "city": "Abai"
+    },
+    {
+        "city": "Jambyl"
+    },
+    {
+        "city": "Ulytau"
+    },
+    {
+        "city": "Kostanay"
+    },
+    {
+        "city": "Kyzylorda"
+    },
+    {
+        "city": "Mangystau"
+    },
+    {
+        "city": "North Kazakhstan"
+    },
+    {
+        "city": "Astana"
+    },
+    {
+        "city": "Pavlodar"
+    },
+    {
+        "city": "Shymkent (city)"
+    },
+    {
+        "city": "Turkestan"
+    },
+    {
+        "city": "West Kazakhstan"
+    },
+    {
+        "city": "Karaganda"
+    },
+    {
+        "city": "Jetisu"
+    },
+    {
+        "city": "East Kazakhstan"
     }
 ]
