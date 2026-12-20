@@ -1874,43 +1874,54 @@
         "city": "KP13 Rason"
     },
     {
-        "city": "MN061 Dornod"
+        "city": "MN061 Dornod",
+        "code": "132170100"
     },
     {
         "city": "MN071 Bayan-Ölgiy"
     },
     {
-        "city": "MN043 Hovd"
+        "city": "MN043 Hovd",
+        "code": "132080100"
     },
     {
-        "city": "MN051 Sühbaatar"
+        "city": "MN051 Sühbaatar",
+        "code": "132310100"
     },
     {
-        "city": "MN063 Dornogovi"
+        "city": "MN063 Dornogovi",
+        "code": "132390100"
     },
     {
-        "city": "MN065 Govi-Altay"
+        "city": "MN065 Govi-Altay",
+        "code": "132210100"
     },
     {
-        "city": "MN069 Bayanhongor"
+        "city": "MN069 Bayanhongor",
+        "code": "132250100"
     },
     {
-        "city": "MN053 Ömnögovi"
+        "city": "MN053 Ömnögovi",
+        "code": "132410100"
     },
     {
-        "city": "MN041 Hövsgöl"
+        "city": "MN041 Hövsgöl",
+        "code": "132110100"
     },
     {
-        "city": "MN067 Bulgan"
+        "city": "MN067 Bulgan",
+        "code": "132120100"
     },
     {
-        "city": "MN046 Uvs"
+        "city": "MN046 Uvs",
+        "code": "132040100"
     },
     {
         "city": "MN049 Selenge"
     },
     {
-        "city": "MN057 Dzavhan"
+        "city": "MN057 Dzavhan",
+        "code": "132190100"
     },
     {
         "city": "MN039 Hentiy"
@@ -1919,19 +1930,23 @@
         "city": "MN037 Darhan-Uul"
     },
     {
-        "city": "MN047 Töv"
+        "city": "MN047 Töv",
+        "code": "132270100"
     },
     {
-        "city": "MN073 Arhangay"
+        "city": "MN073 Arhangay",
+        "code": "132220100"
     },
     {
         "city": "MN035 Orhon"
     },
     {
-        "city": "MN059 Dundgovi"
+        "city": "MN059 Dundgovi",
+        "code": "132360100"
     },
     {
-        "city": "MN055 Övörhangay"
+        "city": "MN055 Övörhangay",
+        "code": "132240100"
     },
     {
         "city": "MN064 Govĭ-Sümber"
