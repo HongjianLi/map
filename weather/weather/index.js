@@ -54,7 +54,7 @@ for (const codeArrElement of codeArr) {
 					(cityFromPage === '芜湖县' && city === '湾沚')    // 芜湖县 was renamed to 湾沚区
 				, `${city} !== ${cityFromPage}`);
 			} else {
-				console.assert([2].includes(levelArr.length), '[2].includes(levelArr.length)');
+				console.assert([2, 4].includes(levelArr.length), '[2, 4].includes(levelArr.length)');
 			}
 			const c7dul = await page.$('.c7d ul');
 			if (await c7dul.isHidden()) {
