@@ -20,6 +20,12 @@ if %ERRORLEVEL% == 0 (
 echo %YYYYMMDD% %time% copy county\forecast.json county\forecast\%datetime%.json
 copy county\forecast.json county\forecast\%datetime%.json
 )
+echo %YYYYMMDD% %time% node index.js province
+node index.js province
+if %ERRORLEVEL% == 0 (
+echo %YYYYMMDD% %time% copy province\forecast.json province\forecast\%datetime%.json
+copy province\forecast.json province\forecast\%datetime%.json
+)
 echo %YYYYMMDD% %time% cd ..
 cd ..
 echo %YYYYMMDD% %time% Script completed
