@@ -123,7 +123,8 @@
         "city": "Miaoli"
     },
     {
-        "city": "Taichung City"
+        "city": "Taichung City",
+        "code": "101340401"
     },
     {
         "city": "Changhua"
@@ -138,7 +139,8 @@
         "city": "Tainan City"
     },
     {
-        "city": "Kaohsiung City"
+        "city": "Kaohsiung City",
+        "code": "101340201"
     },
     {
         "city": "Pingtung"
@@ -162,7 +164,8 @@
         "city": "Nantou"
     },
     {
-        "city": "Taipei City"
+        "city": "Taipei City",
+        "code": "101340101"
     },
     {
         "city": "Chiayi City"
@@ -1407,7 +1410,8 @@
         "city": "Ōita"
     },
     {
-        "city": "Fukuoka"
+        "city": "Fukuoka",
+        "code": "103184100"
     },
     {
         "city": "Saga"
@@ -1473,7 +1477,8 @@
         "city": "Iwate"
     },
     {
-        "city": "Miyagi"
+        "city": "Miyagi",
+        "code": "103106100"
     },
     {
         "city": "Fukushima"
@@ -1485,7 +1490,8 @@
         "city": "Chiba"
     },
     {
-        "city": "Tokyo"
+        "city": "Tokyo",
+        "code": "103010100"
     },
     {
         "city": "Kanagawa"
@@ -1494,7 +1500,8 @@
         "city": "Shizuoka"
     },
     {
-        "city": "Aichi"
+        "city": "Aichi",
+        "code": "103132100"
     },
     {
         "city": "Mie"
@@ -1503,7 +1510,8 @@
         "city": "Wakayama"
     },
     {
-        "city": "Ōsaka"
+        "city": "Ōsaka",
+        "code": "103163100"
     },
     {
         "city": "Okayama"
@@ -1512,10 +1520,12 @@
         "city": "Hiroshima"
     },
     {
-        "city": "Hokkaidō"
+        "city": "Hokkaidō",
+        "code": "103560100"
     },
     {
-        "city": "Okinawa"
+        "city": "Okinawa",
+        "code": "103249100"
     },
     {
         "city": "Gunma"
@@ -1563,7 +1573,8 @@
         "city": "South Gyeongsang"
     },
     {
-        "city": "Busan"
+        "city": "Busan",
+        "code": "102490100"
     },
     {
         "city": "Ulsan"
@@ -1572,10 +1583,12 @@
         "city": "North Gyeongsang"
     },
     {
-        "city": "Jeju"
+        "city": "Jeju",
+        "code": "102640100"
     },
     {
-        "city": "Seoul"
+        "city": "Seoul",
+        "code": "102010100"
     },
     {
         "city": "Daejeon"
@@ -1611,7 +1624,8 @@
         "city": "North Pyongan"
     },
     {
-        "city": "Pyongyang"
+        "city": "Pyongyang",
+        "code": "127010100"
     },
     {
         "city": "Ryanggang"
