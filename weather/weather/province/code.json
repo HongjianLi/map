@@ -144,48 +144,58 @@
         "city": "TWPEN Penghu"
     },
     {
-        "city": "TWTAO Taoyuan"
+        "city": "TWTAO Taoyuan",
+        "code": "101340102"
     },
     {
         "city": "TWHSQ Hsinchu"
     },
     {
-        "city": "TWHSZ Hsinchu City"
+        "city": "TWHSZ Hsinchu City",
+        "code": "101340103"
     },
     {
-        "city": "TWMIA Miaoli"
+        "city": "TWMIA Miaoli",
+        "code": "101340402"
     },
     {
         "city": "TWTXG Taichung City",
         "code": "101340401"
     },
     {
-        "city": "TWCHA Changhua"
+        "city": "TWCHA Changhua",
+        "code": "101340403"
     },
     {
-        "city": "TWYUN Yunlin"
+        "city": "TWYUN Yunlin",
+        "code": "101340406"
     },
     {
         "city": "TWCYQ Chiayi"
     },
     {
-        "city": "TWTNN Tainan City"
+        "city": "TWTNN Tainan City",
+        "code": "101340203"
     },
     {
         "city": "TWKHH Kaohsiung City",
         "code": "101340201"
     },
     {
-        "city": "TWPIF Pingtung"
+        "city": "TWPIF Pingtung",
+        "code": "101340205"
     },
     {
-        "city": "TWTTT Taitung"
+        "city": "TWTTT Taitung",
+        "code": "101340204"
     },
     {
-        "city": "TWHUA Hualien"
+        "city": "TWHUA Hualien",
+        "code": "101340405"
     },
     {
-        "city": "TWILA Yilan"
+        "city": "TWILA Yilan",
+        "code": "101340104"
     },
     {
         "city": "TWNWT New Taipei City"
@@ -194,14 +204,16 @@
         "city": "TWKEE Keelung City"
     },
     {
-        "city": "TWNAN Nantou"
+        "city": "TWNAN Nantou",
+        "code": "101340404"
     },
     {
         "city": "TWTPE Taipei City",
         "code": "101340101"
     },
     {
-        "city": "TWCYI Chiayi City"
+        "city": "TWCYI Chiayi City",
+        "code": "101340202"
     },
     {
         "city": "VN28 Kon Tum"
@@ -546,19 +558,24 @@
         "city": "KH25 Tboung Khmum"
     },
     {
-        "city": "TH32 Surin"
+        "city": "TH32 Surin",
+        "code": "106670100"
     },
     {
-        "city": "TH33 Si Sa Ket"
+        "city": "TH33 Si Sa Ket",
+        "code": "106530100"
     },
     {
-        "city": "TH34 Ubon Ratchathani"
+        "city": "TH34 Ubon Ratchathani",
+        "code": "106510100"
     },
     {
-        "city": "TH27 Sa Kaeo"
+        "city": "TH27 Sa Kaeo",
+        "code": "106740100"
     },
     {
-        "city": "TH31 Buri Ram"
+        "city": "TH31 Buri Ram",
+        "code": "106720100"
     },
     {
         "city": "TH23 Trat"
@@ -567,26 +584,32 @@
         "city": "TH22 Chanthaburi"
     },
     {
-        "city": "TH91 Satun"
+        "city": "TH91 Satun",
+        "code": "106117100"
     },
     {
-        "city": "TH90 Songkhla"
+        "city": "TH90 Songkhla",
+        "code": "106115100"
     },
     {
-        "city": "TH95 Yala"
+        "city": "TH95 Yala",
+        "code": "106121100"
     },
     {
-        "city": "TH96 Narathiwat"
+        "city": "TH96 Narathiwat",
+        "code": "106122100"
     },
     {
-        "city": "TH57 Chiang Rai"
+        "city": "TH57 Chiang Rai",
+        "code": "106040100"
     },
     {
         "city": "TH50 Chiang Mai",
         "code": "106110100"
     },
     {
-        "city": "TH58 Mae Hong Son"
+        "city": "TH58 Mae Hong Son",
+        "code": "106020100"
     },
     {
         "city": "TH63 Tak"
@@ -599,16 +622,20 @@
         "city": "TH77 Prachuap Khiri Khan"
     },
     {
-        "city": "TH76 Phetchaburi"
+        "city": "TH76 Phetchaburi",
+        "code": "106880100"
     },
     {
-        "city": "TH70 Ratchaburi"
+        "city": "TH70 Ratchaburi",
+        "code": "106870100"
     },
     {
-        "city": "TH86 Chumphon"
+        "city": "TH86 Chumphon",
+        "code": "106980100"
     },
     {
-        "city": "TH85 Ranong"
+        "city": "TH85 Ranong",
+        "code": "106125100"
     },
     {
         "city": "TH56 Phayao"
@@ -621,7 +648,8 @@
         "code": "106190100"
     },
     {
-        "city": "TH65 Phitsanulok"
+        "city": "TH65 Phitsanulok",
+        "code": "106340100"
     },
     {
         "city": "TH42 Loei"
@@ -630,10 +658,12 @@
         "city": "TH38 Bueng Kan"
     },
     {
-        "city": "TH43 Nong Khai"
+        "city": "TH43 Nong Khai",
+        "code": "106200100"
     },
     {
-        "city": "TH48 Nakhon Phanom"
+        "city": "TH48 Nakhon Phanom",
+        "code": "106250100"
     },
     {
         "city": "TH49 Mukdahan"
@@ -645,17 +675,20 @@
         "city": "TH82 Phangnga"
     },
     {
-        "city": "TH81 Krabi"
+        "city": "TH81 Krabi",
+        "code": "106124100"
     },
     {
-        "city": "TH92 Trang"
+        "city": "TH92 Trang",
+        "code": "106114100"
     },
     {
         "city": "TH94 Pattani",
         "code": "106123100"
     },
     {
-        "city": "TH93 Phatthalung"
+        "city": "TH93 Phatthalung",
+        "code": "106108100"
     },
     {
         "city": "TH80 Nakhon Si Thammarat"
@@ -687,22 +720,27 @@
         "city": "TH21 Rayong"
     },
     {
-        "city": "TH83 Phuket"
+        "city": "TH83 Phuket",
+        "code": "106111100"
     },
     {
-        "city": "TH40 Khon Kaen"
+        "city": "TH40 Khon Kaen",
+        "code": "106370100"
     },
     {
-        "city": "TH47 Sakon Nakhon"
+        "city": "TH47 Sakon Nakhon",
+        "code": "106240100"
     },
     {
-        "city": "TH72 Suphan Buri"
+        "city": "TH72 Suphan Buri",
+        "code": "106610100"
     },
     {
         "city": "TH17 Sing Buri"
     },
     {
-        "city": "TH18 Chai Nat"
+        "city": "TH18 Chai Nat",
+        "code": "106470100"
     },
     {
         "city": "TH15 Ang Thong"
@@ -735,10 +773,12 @@
         "city": "TH39 Nong Bua Lam Phu"
     },
     {
-        "city": "TH16 Lop Buri"
+        "city": "TH16 Lop Buri",
+        "code": "106620100"
     },
     {
-        "city": "TH41 Udon Thani"
+        "city": "TH41 Udon Thani",
+        "code": "106220100"
     },
     {
         "city": "TH14 Phra Nakhon Si Ayutthaya"
@@ -747,19 +787,23 @@
         "city": "TH12 Nonthaburi"
     },
     {
-        "city": "TH73 Nakhon Pathom"
+        "city": "TH73 Nakhon Pathom",
+        "code": "106760100"
     },
     {
-        "city": "TH62 Kamphaeng Phet"
+        "city": "TH62 Kamphaeng Phet",
+        "code": "106360100"
     },
     {
         "city": "TH52 Lampang"
     },
     {
-        "city": "TH64 Sukhothai"
+        "city": "TH64 Sukhothai",
+        "code": "106280100"
     },
     {
-        "city": "TH60 Nakhon Sawan"
+        "city": "TH60 Nakhon Sawan",
+        "code": "106450100"
     },
     {
         "city": "TH67 Phetchabun",
@@ -773,10 +817,12 @@
         "code": "106480100"
     },
     {
-        "city": "TH54 Phrae"
+        "city": "TH54 Phrae",
+        "code": "106140100"
     },
     {
-        "city": "TH51 Lamphun"
+        "city": "TH51 Lamphun",
+        "code": "106130100"
     },
     {
         "city": "TH25 Prachin Buri",
@@ -786,17 +832,19 @@
         "city": "TH35 Yasothon"
     },
     {
-        "city": "TH20 Chon Buri"
+        "city": "TH20 Chon Buri",
+        "code": "106820100"
     },
     {
         "city": "MM16 Rakhine",
-        "code": "108210100"
+        "code": "108190100"
     },
     {
         "city": "MM14 Chin"
     },
     {
-        "city": "MM11 Kachin"
+        "city": "MM11 Kachin",
+        "code": "108040100"
     },
     {
         "city": "MM01 Sagaing",
@@ -810,14 +858,16 @@
         "city": "MM12 Kayah"
     },
     {
-        "city": "MM13 Kayin"
+        "city": "MM13 Kayin",
+        "code": "108320100"
     },
     {
-        "city": "MM15 Mon"
+        "city": "MM15 Mon",
+        "code": "108330100f"
     },
     {
         "city": "MM05 Tanintharyi",
-        "code": "108370100"
+        "code": "108350100"
     },
     {
         "city": "MM07 Ayeyarwady",
@@ -851,21 +901,24 @@
         "code": "145010100"
     },
     {
-        "city": "BDD Khulna"
+        "city": "BDD Khulna",
+        "code": "145210100"
     },
     {
-        "city": "BDH Mymensingh"
+        "city": "BDH Mymensingh",
+        "code": "145060100"
     },
     {
         "city": "BDE Rajshahi",
-        "code": "145040100"
+        "code": "145080100"
     },
     {
         "city": "BDF Rangpur",
-        "code": "145030100"
+        "code": "145020100"
     },
     {
-        "city": "BDG Sylhet"
+        "city": "BDG Sylhet",
+        "code": "145070100"
     },
     {
         "city": "BTTY Tashi Yangtse"
@@ -973,10 +1026,12 @@
         "city": "NPBH Bheri"
     },
     {
-        "city": "INAN Andaman and Nicobar"
+        "city": "INAN Andaman and Nicobar",
+        "code": "113429100"
     },
     {
-        "city": "INTG Telangana"
+        "city": "INTG Telangana",
+        "code": "113343100"
     },
     {
         "city": "INAP Andhra Pradesh"
@@ -988,13 +1043,16 @@
         "city": "INAS Assam"
     },
     {
-        "city": "INBR Bihar"
+        "city": "INBR Bihar",
+        "code": "113141100"
     },
     {
-        "city": "INCH Chandigarh"
+        "city": "INCH Chandigarh",
+        "code": "113250100"
     },
     {
-        "city": "INCT Chhattisgarh"
+        "city": "INCT Chhattisgarh",
+        "code": "113264100"
     },
     {
         "city": "INDH Dādra and Nagar Haveli and Damān and Diu"
@@ -1007,13 +1065,15 @@
         "city": "INGA Goa"
     },
     {
-        "city": "INGJ Gujarat"
+        "city": "INGJ Gujarat",
+        "code": "113187100"
     },
     {
         "city": "INHR Haryana"
     },
     {
-        "city": "INHP Himachal Pradesh"
+        "city": "INHP Himachal Pradesh",
+        "code": "113180100"
     },
     {
         "city": "INJH Jharkhand"
@@ -1036,19 +1096,23 @@
         "city": "INMN Manipur"
     },
     {
-        "city": "INML Meghalaya"
+        "city": "INML Meghalaya",
+        "code": "113504100"
     },
     {
         "city": "INMZ Mizoram"
     },
     {
-        "city": "INNL Nagaland"
+        "city": "INNL Nagaland",
+        "code": "113153100"
     },
     {
-        "city": "INOR Orissa"
+        "city": "INOR Orissa",
+        "code": "113295100"
     },
     {
-        "city": "INPY Puducherry"
+        "city": "INPY Puducherry",
+        "code": "113428100"
     },
     {
         "city": "INPB Punjab"
@@ -1057,19 +1121,23 @@
         "city": "INRJ Rajasthan"
     },
     {
-        "city": "INSK Sikkim"
+        "city": "INSK Sikkim",
+        "code": "113730100"
     },
     {
         "city": "INTN Tamil Nadu"
     },
     {
-        "city": "INTR Tripura"
+        "city": "INTR Tripura",
+        "code": "113497100"
     },
     {
-        "city": "INUP Uttar Pradesh"
+        "city": "INUP Uttar Pradesh",
+        "code": "113900100"
     },
     {
-        "city": "INUT Uttaranchal"
+        "city": "INUT Uttaranchal",
+        "code": "113260100"
     },
     {
         "city": "INWB West Bengal"
@@ -1084,13 +1152,15 @@
         "city": "INLA Ladakh"
     },
     {
-        "city": "PKGB Northern Areas"
+        "city": "PKGB Northern Areas",
+        "code": "114110100"
     },
     {
         "city": "PKKP K.P."
     },
     {
-        "city": "PKBA Baluchistan"
+        "city": "PKBA Baluchistan",
+        "code": "114490100"
     },
     {
         "city": "PKPB Punjab",
@@ -1108,22 +1178,27 @@
         "code": "114010100"
     },
     {
-        "city": "LK53 Trikuṇāmalaya"
+        "city": "LK53 Trikuṇāmalaya",
+        "code": "117060100"
     },
     {
-        "city": "LK45 Mulativ"
+        "city": "LK45 Mulativ",
+        "code": "117030100"
     },
     {
-        "city": "LK41 Yāpanaya"
+        "city": "LK41 Yāpanaya",
+        "code": "117020100"
     },
     {
         "city": "LK42 Kilinŏchchi"
     },
     {
-        "city": "LK43 Mannārama"
+        "city": "LK43 Mannārama",
+        "code": "117040100"
     },
     {
-        "city": "LK62 Puttalama"
+        "city": "LK62 Puttalama",
+        "code": "117090100"
     },
     {
         "city": "LK12 Gampaha"
@@ -1148,10 +1223,12 @@
         "city": "LK52 Ampāra"
     },
     {
-        "city": "LK51 Maḍakalapuva"
+        "city": "LK51 Maḍakalapuva",
+        "code": "117100100"
     },
     {
-        "city": "LK91 Ratnapura"
+        "city": "LK91 Ratnapura",
+        "code": "117190100"
     },
     {
         "city": "LK82 Mŏṇarāgala"
@@ -1160,7 +1237,8 @@
         "city": "LK92 Kægalla"
     },
     {
-        "city": "LK81 Badulla"
+        "city": "LK81 Badulla",
+        "code": "117180100"
     },
     {
         "city": "LK22 Mātale"
@@ -1169,7 +1247,8 @@
         "city": "LK72 Pŏḷŏnnaruva"
     },
     {
-        "city": "LK61 Kuruṇægala"
+        "city": "LK61 Kuruṇægala",
+        "code": "117110100"
     },
     {
         "city": "LK71 Anurādhapura"
@@ -1178,7 +1257,8 @@
         "city": "LK23 Nuvara Ĕliya"
     },
     {
-        "city": "LK44 Vavuniyāva"
+        "city": "LK44 Vavuniyāva",
+        "code": "117050100"
     },
     {
         "city": "LK21 Mahanuvara"
@@ -1255,21 +1335,23 @@
         "code": "136640100"
     },
     {
-        "city": "PH13 Caraga"
+        "city": "PH13 Caraga",
+        "code": "136630100"
     },
     {
-        "city": "PH10 Northern Mindanao"
+        "city": "PH10 Northern Mindanao",
+        "code": "136610100"
     },
     {
         "city": "PH14 Autonomous Region in Muslim Mindanao"
     },
     {
         "city": "PH09 Zamboanga Peninsula",
-        "code": "136580100"
+        "code": "136680100"
     },
     {
         "city": "PH41 Mimaropa",
-        "code": "136270100"
+        "code": "136260100"
     },
     {
         "city": "PH40 Calabarzon",
@@ -1277,19 +1359,19 @@
     },
     {
         "city": "PH08 Eastern Visayas",
-        "code": "136460100"
+        "code": "136450100"
     },
     {
         "city": "PH05 Bicol",
-        "code": "136360100"
+        "code": "136350100"
     },
     {
         "city": "PH03 Central Luzon",
-        "code": "136140100"
+        "code": "136310100"
     },
     {
         "city": "PH02 Cagayan Valley",
-        "code": "136070100"
+        "code": "136080100"
     },
     {
         "city": "PH00 National Capital Region",
@@ -1300,16 +1382,20 @@
         "code": "136160100"
     },
     {
-        "city": "PH01 Ilocos"
+        "city": "PH01 Ilocos",
+        "code": "136060100"
     },
     {
-        "city": "PH07 Central Visayas"
+        "city": "PH07 Central Visayas",
+        "code": "136520100"
     },
     {
-        "city": "PH06 Western Visayas"
+        "city": "PH06 Western Visayas",
+        "code": "136500100"
     },
     {
-        "city": "PH12 Soccsksargen"
+        "city": "PH12 Soccsksargen",
+        "code": "136690100"
     },
 	{
 		"city": "MPX01 Rota"
@@ -1322,7 +1408,8 @@
         "code": "401542100"
 	},
 	{
-		"city": "MPX04 Northern Islands"
+		"city": "MPX04 Northern Islands",
+        "code": "401542100"
 	},
     {
         "city": "GU Guam"
@@ -1384,17 +1471,19 @@
     },
     {
         "city": "MY02 Kedah",
-        "code": "105310100"
+        "code": "105290100"
     },
     {
         "city": "MY03 Kelantan",
         "code": "105310100"
     },
     {
-        "city": "MY08 Perak"
+        "city": "MY08 Perak",
+        "code": "105370100"
     },
     {
-        "city": "MY13 Sarawak"
+        "city": "MY13 Sarawak",
+        "code": "105020100"
     },
     {
         "city": "MY07 Pulau Pinang"
@@ -1406,19 +1495,23 @@
         "city": "MY05 Negeri Sembilan"
     },
     {
-        "city": "MY04 Melaka"
+        "city": "MY04 Melaka",
+        "code": "105210100"
     },
     {
         "city": "MY01 Johor"
     },
     {
-        "city": "MY06 Pahang"
+        "city": "MY06 Pahang",
+        "code": "105200100"
     },
     {
-        "city": "MY11 Terengganu"
+        "city": "MY11 Terengganu",
+        "code": "105330100"
     },
     {
-        "city": "MY15 Labuan"
+        "city": "MY15 Labuan",
+        "code": "105070100"
     },
     {
         "city": "MY14 Kuala Lumpur",
@@ -1485,7 +1578,8 @@
         "city": "IDSN Sulawesi Selatan"
     },
     {
-        "city": "IDJT Jawa Tengah"
+        "city": "IDJT Jawa Tengah",
+        "code": "111220100"
     },
     {
         "city": "IDJB Jawa Barat"
@@ -1495,7 +1589,8 @@
         "code": "111010101"
     },
     {
-        "city": "IDBT Banten"
+        "city": "IDBT Banten",
+        "code": "111140100"
     },
     {
         "city": "IDYO Yogyakarta"
@@ -1580,7 +1675,8 @@
         "city": "PGEBR East New Britain Province"
     },
     {
-        "city": "PGESW East Sepik Province"
+        "city": "PGESW East Sepik Province",
+        "code": "607040100"
     },
     {
         "city": "PGEHG Eastern Highlands Province"
@@ -1598,7 +1694,8 @@
         "city": "PGJWK Jiwaka Province"
     },
     {
-        "city": "PGMPM Madang Province"
+        "city": "PGMPM Madang Province",
+        "code": "607070100"
     },
     {
         "city": "PGMRL Manus Province"
@@ -1614,7 +1711,8 @@
         "code": "607010100"
     },
     {
-        "city": "PGNIK New Ireland Province"
+        "city": "PGNIK New Ireland Province",
+        "code": "607170100"
     },
     {
         "city": "PGNPP Northern (Oro) Province"
@@ -1626,129 +1724,163 @@
         "city": "PGWBK West New Britain Province"
     },
     {
-        "city": "PGSAN West Sepik (Sandaun) Province"
+        "city": "PGSAN West Sepik (Sandaun) Province",
+        "code": "607080100"
     },
     {
         "city": "PGWHM Western Highlands Province"
     },
     {
-        "city": "PGWPD Western Province"
+        "city": "PGWPD Western Province",
+        "code": "607030100"
     },
     {
-        "city": "JP46 Kagoshima"
+        "city": "JP46 Kagoshima",
+        "code": "103263100"
     },
     {
-        "city": "JP44 Ōita"
+        "city": "JP44 Ōita",
+        "code": "103192100"
     },
     {
         "city": "JP40 Fukuoka",
         "code": "103184100"
     },
     {
-        "city": "JP41 Saga"
+        "city": "JP41 Saga",
+        "code": "103264100"
     },
     {
-        "city": "JP42 Nagasaki"
+        "city": "JP42 Nagasaki",
+        "code": "103193100"
     },
     {
-        "city": "JP43 Kumamoto"
+        "city": "JP43 Kumamoto",
+        "code": "103195100"
     },
     {
-        "city": "JP45 Miyazaki"
+        "city": "JP45 Miyazaki",
+        "code": "103202100"
     },
     {
-        "city": "JP36 Tokushima"
+        "city": "JP36 Tokushima",
+        "code": "103232100"
     },
     {
-        "city": "JP37 Kagawa"
+        "city": "JP37 Kagawa",
+        "code": "103229100"
     },
     {
-        "city": "JP38 Ehime"
+        "city": "JP38 Ehime",
+        "code": "103227100"
     },
     {
-        "city": "JP39 Kōchi"
+        "city": "JP39 Kōchi",
+        "code": "103231100"
     },
     {
-        "city": "JP32 Shimane"
+        "city": "JP32 Shimane",
+        "code": "103370100"
     },
     {
-        "city": "JP35 Yamaguchi"
+        "city": "JP35 Yamaguchi",
+        "code": "103171100"
     },
     {
-        "city": "JP31 Tottori"
+        "city": "JP31 Tottori",
+        "code": "103410100"
     },
     {
-        "city": "JP28 Hyōgo"
+        "city": "JP28 Hyōgo",
+        "code": "103161100"
     },
     {
-        "city": "JP26 Kyōto"
+        "city": "JP26 Kyōto",
+        "code": "103090100"
     },
     {
-        "city": "JP18 Fukui"
+        "city": "JP18 Fukui",
+        "code": "103121100"
     },
     {
-        "city": "JP17 Ishikawa"
+        "city": "JP17 Ishikawa",
+        "code": "103115100"
     },
     {
-        "city": "JP16 Toyama"
+        "city": "JP16 Toyama",
+        "code": "103117100"
     },
     {
-        "city": "JP15 Niigata"
+        "city": "JP15 Niigata",
+        "code": "103114100"
     },
     {
-        "city": "JP06 Yamagata"
+        "city": "JP06 Yamagata",
+        "code": "103105100"
     },
     {
-        "city": "JP05 Akita"
+        "city": "JP05 Akita",
+        "code": "103101100"
     },
     {
-        "city": "JP02 Aomori"
+        "city": "JP02 Aomori",
+        "code": "103970100"
     },
     {
-        "city": "JP03 Iwate"
+        "city": "JP03 Iwate",
+        "code": "103102100"
     },
     {
         "city": "JP04 Miyagi",
         "code": "103106100"
     },
     {
-        "city": "JP07 Fukushima"
+        "city": "JP07 Fukushima",
+        "code": "103109100"
     },
     {
-        "city": "JP08 Ibaraki"
+        "city": "JP08 Ibaraki",
+        "code": "103128100"
     },
     {
-        "city": "JP12 Chiba"
+        "city": "JP12 Chiba",
+        "code": "103160100"
     },
     {
         "city": "JP13 Tokyo",
         "code": "103010100"
     },
     {
-        "city": "JP14 Kanagawa"
+        "city": "JP14 Kanagawa",
+        "code": "103050100"
     },
     {
-        "city": "JP22 Shizuoka"
+        "city": "JP22 Shizuoka",
+        "code": "103350100"
     },
     {
         "city": "JP23 Aichi",
         "code": "103132100"
     },
     {
-        "city": "JP24 Mie"
+        "city": "JP24 Mie",
+        "code": "103170100"
     },
     {
-        "city": "JP30 Wakayama"
+        "city": "JP30 Wakayama",
+        "code": "103166100"
     },
     {
         "city": "JP27 Ōsaka",
         "code": "103163100"
     },
     {
-        "city": "JP33 Okayama"
+        "city": "JP33 Okayama",
+        "code": "103159100"
     },
     {
-        "city": "JP34 Hiroshima"
+        "city": "JP34 Hiroshima",
+        "code": "103156100"
     },
     {
         "city": "JP01 Hokkaidō",
@@ -1759,16 +1891,20 @@
         "code": "103249100"
     },
     {
-        "city": "JP10 Gunma"
+        "city": "JP10 Gunma",
+        "code": "103126100"
     },
     {
-        "city": "JP20 Nagano"
+        "city": "JP20 Nagano",
+        "code": "103118100"
     },
     {
-        "city": "JP09 Tochigi"
+        "city": "JP09 Tochigi",
+        "code": "103120100"
     },
     {
-        "city": "JP21 Gifu"
+        "city": "JP21 Gifu",
+        "code": "103130100"
     },
     {
         "city": "JP25 Shiga"
@@ -1777,25 +1913,31 @@
         "city": "JP11 Saitama"
     },
     {
-        "city": "JP19 Yamanashi"
+        "city": "JP19 Yamanashi",
+        "code": "103134100"
     },
     {
-        "city": "JP29 Nara"
+        "city": "JP29 Nara",
+        "code": "103169100"
     },
     {
-        "city": "KR42 Gangwon"
+        "city": "KR42 Gangwon",
+        "code": "102090100"
     },
     {
-        "city": "KR41 Gyeonggi"
+        "city": "KR41 Gyeonggi",
+        "code": "102200100"
     },
     {
         "city": "KR44 South Chungcheong"
     },
     {
-        "city": "KR28 Incheon"
+        "city": "KR28 Incheon",
+        "code": "102150100"
     },
     {
-        "city": "KR45 North Jeolla"
+        "city": "KR45 North Jeolla",
+        "code": "102400100"
     },
     {
         "city": "KR46 South Jeolla"
@@ -1808,10 +1950,12 @@
         "code": "102490100"
     },
     {
-        "city": "KR31 Ulsan"
+        "city": "KR31 Ulsan",
+        "code": "102430100"
     },
     {
-        "city": "KR47 North Gyeongsang"
+        "city": "KR47 North Gyeongsang",
+        "code": "102320100"
     },
     {
         "city": "KR49 Jeju",
@@ -1822,50 +1966,63 @@
         "code": "102010100"
     },
     {
-        "city": "KR30 Daejeon"
+        "city": "KR30 Daejeon",
+        "code": "102300100"
     },
     {
         "city": "KR50 Sejong"
     },
     {
-        "city": "KR43 North Chungcheong"
+        "city": "KR43 North Chungcheong",
+        "code": "102290100"
     },
     {
-        "city": "KR29 Gwangju"
+        "city": "KR29 Gwangju",
+        "code": "102460100"
     },
     {
-        "city": "KR27 Daegu"
+        "city": "KR27 Daegu",
+        "code": "102380100"
     },
     {
-        "city": "KP04 Jagang"
+        "city": "KP04 Jagang",
+        "code": "127070100"
     },
     {
-        "city": "KP07 Kangwon"
+        "city": "KP07 Kangwon",
+        "code": "127190100"
     },
     {
-        "city": "KP14 Nampo"
+        "city": "KP14 Nampo",
+        "code": "127200100"
     },
     {
-        "city": "KP09 North Hamgyong"
+        "city": "KP09 North Hamgyong",
+        "code": "127040100"
     },
     {
-        "city": "KP06 North Hwanghae"
+        "city": "KP06 North Hwanghae",
+        "code": "127220100"
     },
     {
-        "city": "KP03 North Pyongan"
+        "city": "KP03 North Pyongan",
+        "code": "127120100"
     },
     {
         "city": "KP01 Pyongyang",
         "code": "127010100"
     },
     {
-        "city": "KP10 Ryanggang"
+        "city": "KP10 Ryanggang",
+        "code": "127060100"
     },
     {
-        "city": "KP08 South Hamgyong"
+        "city": "KP08 South Hamgyong",
+        "code": "127150100"
     },
     {
-        "city": "KP05 South Hwanghae"
+        "city": "KP05 South Hwanghae",
+        "code": "127250100"
     },
     {
         "city": "KP02 South Pyongan"
@@ -1910,7 +2067,7 @@
     },
     {
         "city": "MN067 Bulgan",
-        "code": "132120100"
+        "code": "132140100"
     },
     {
         "city": "MN046 Uvs",
@@ -1946,7 +2103,7 @@
     },
     {
         "city": "MN055 Övörhangay",
-        "code": "132240100"
+        "code": "132260100"
     },
     {
         "city": "MN064 Govĭ-Sümber"
@@ -1956,13 +2113,15 @@
         "code": "132010100"
     },
     {
-        "city": "AFBDS Badakhshan"
+        "city": "AFBDS Badakhshan",
+        "code": "155020100"
     },
     {
         "city": "AFTAK Takhar"
     },
     {
-        "city": "AFKDZ Kunduz"
+        "city": "AFKDZ Kunduz",
+        "code": "155080100"
     },
     {
         "city": "AFBAL Balkh"
@@ -1977,13 +2136,16 @@
         "city": "AFBDG Badghis"
     },
     {
-        "city": "AFHER Hirat"
+        "city": "AFHER Hirat",
+        "code": "155220100"
     },
     {
-        "city": "AFNIM Nimroz"
+        "city": "AFNIM Nimroz",
+        "code": "155410100"
     },
     {
-        "city": "AFFRA Farah"
+        "city": "AFFRA Farah",
+        "code": "155370100"
     },
     {
         "city": "AFKNR Kunar"
@@ -1992,22 +2154,27 @@
         "city": "AFNUR Nuristan"
     },
     {
-        "city": "AFNAN Nangarhar"
+        "city": "AFNAN Nangarhar",
+        "code": "155320100"
     },
     {
-        "city": "AFKHO Khost"
+        "city": "AFKHO Khost",
+        "code": "155360100"
     },
     {
         "city": "AFPKA Paktya"
     },
     {
-        "city": "AFPIA Paktika"
+        "city": "AFPIA Paktika",
+        "code": "155350100"
     },
     {
-        "city": "AFZAB Zabul"
+        "city": "AFZAB Zabul",
+        "code": "114540100"
     },
     {
-        "city": "AFKAN Kandahar"
+        "city": "AFKAN Kandahar",
+        "code": "155430100"
     },
     {
         "city": "AFHEL Hilmand"
@@ -2038,7 +2205,8 @@
         "city": "AFWAR Wardak"
     },
     {
-        "city": "AFBAM Bamyan"
+        "city": "AFBAM Bamyan",
+        "code": "155250100"
     },
     {
         "city": "AFPAR Parwan"
@@ -2047,7 +2215,8 @@
         "city": "AFSAR Sari Pul"
     },
     {
-        "city": "AFGHO Ghor"
+        "city": "AFGHO Ghor",
+        "code": "155240100"
     },
     {
         "city": "AFBGL Baghlan"
@@ -2059,10 +2228,12 @@
         "city": "AFDAY Daykundi"
     },
     {
-        "city": "IR02 West Azarbaijan"
+        "city": "IR02 West Azarbaijan",
+        "code": "112102100"
     },
     {
-        "city": "IR01 East Azarbaijan"
+        "city": "IR01 East Azarbaijan",
+        "code": "112020100"
     },
     {
         "city": "IR03 Ardebil"
@@ -2071,13 +2242,15 @@
         "city": "IR19 Gilan"
     },
     {
-        "city": "IR16 Kordestan"
+        "city": "IR16 Kordestan",
+        "code": "112122100"
     },
     {
         "city": "IR17 Kermanshah"
     },
     {
-        "city": "IR05 Ilam"
+        "city": "IR05 Ilam",
+        "code": "112129100"
     },
     {
         "city": "IR10 Khuzestan"
@@ -2089,37 +2262,47 @@
         "city": "IR27 Golestan"
     },
     {
-        "city": "IR30 Razavi Khorasan"
+        "city": "IR30 Razavi Khorasan",
+        "code": "112030100"
     },
     {
-        "city": "IR29 South Khorasan"
+        "city": "IR29 South Khorasan",
+        "code": "112138100"
     },
     {
-        "city": "IR13 Sistan and Baluchestan"
+        "city": "IR13 Sistan and Baluchestan",
+        "code": "112154100"
     },
     {
-        "city": "IR06 Bushehr"
+        "city": "IR06 Bushehr",
+        "code": "112155100"
     },
     {
-        "city": "IR23 Hormozgan"
+        "city": "IR23 Hormozgan",
+        "code": "112159100"
     },
     {
         "city": "IR21 Mazandaran"
     },
     {
-        "city": "IR12 Semnan"
+        "city": "IR12 Semnan",
+        "code": "112123100"
     },
     {
-        "city": "IR11 Zanjan"
+        "city": "IR11 Zanjan",
+        "code": "112111100"
     },
     {
-        "city": "IR28 Qazvin"
+        "city": "IR28 Qazvin",
+        "code": "112112100"
     },
     {
-        "city": "IR22 Markazi"
+        "city": "IR22 Markazi",
+        "code": "112128100"
     },
     {
-        "city": "IR04 Esfahan"
+        "city": "IR04 Esfahan",
+        "code": "112050100"
     },
     {
         "city": "IR08 Chahar Mahall and Bakhtiari"
@@ -2128,19 +2311,23 @@
         "city": "IR18 Kohgiluyeh and Buyer Ahmad"
     },
     {
-        "city": "IR14 Fars"
+        "city": "IR14 Fars",
+        "code": "112040100"
     },
     {
-        "city": "IR15 Kerman"
+        "city": "IR15 Kerman",
+        "code": "112149100"
     },
     {
         "city": "IR24 Hamadan"
     },
     {
-        "city": "IR20 Lorestan"
+        "city": "IR20 Lorestan",
+        "code": "112130100"
     },
     {
-        "city": "IR25 Yazd"
+        "city": "IR25 Yazd",
+        "code": "112142100"
     },
     {
         "city": "IR26 Qom"
@@ -2159,10 +2346,12 @@
         "city": "TJRA Tadzhikistan Territories"
     },
     {
-        "city": "TJGB Gorno-Badakhshan"
+        "city": "TJGB Gorno-Badakhshan",
+        "code": "156230100"
     },
     {
-        "city": "TJKT Khatlon"
+        "city": "TJKT Khatlon",
+        "code": "156180100"
     },
     {
         "city": "TJDU Dushanbe",
@@ -2176,7 +2365,8 @@
         "code": "144010100"
     },
     {
-        "city": "KGC Chui"
+        "city": "KGC Chui",
+        "code": "144010100"
     },
     {
         "city": "KGY Issyk-Kul"
@@ -2185,7 +2375,8 @@
         "city": "KGJ Jalal-Abad"
     },
     {
-        "city": "KGN Naryn"
+        "city": "KGN Naryn",
+        "code": "144040100"
     },
     {
         "city": "KGO Osh"
@@ -2194,7 +2385,8 @@
         "city": "KGGO Osh (city)"
     },
     {
-        "city": "KGT Talas"
+        "city": "KGT Talas",
+        "code": "144060100"
     },
     {
         "city": "TMD Daşoguz Region"
@@ -2216,13 +2408,15 @@
         "code": "140010100"
     },
     {
-        "city": "UZFA Ferghana"
+        "city": "UZFA Ferghana",
+        "code": "115350100"
     },
     {
         "city": "UZTO Tashkent"
     },
     {
-        "city": "UZNG Namangan"
+        "city": "UZNG Namangan",
+        "code": "115270100"
     },
     {
         "city": "UZAN Andijon"
@@ -2231,25 +2425,30 @@
         "city": "UZSI Sirdaryo"
     },
     {
-        "city": "UZJI Jizzakh"
+        "city": "UZJI Jizzakh",
+        "code": "115210100"
     },
     {
-        "city": "UZSA Samarkand"
+        "city": "UZSA Samarkand",
+        "code": "115310100"
     },
     {
         "city": "UZQA Kashkadarya"
     },
     {
-        "city": "UZSU Surkhandarya"
+        "city": "UZSU Surkhandarya",
+        "code": "115340100"
     },
     {
-        "city": "UZQR Karakalpakstan"
+        "city": "UZQR Karakalpakstan",
+        "code": "115080100"
     },
     {
         "city": "UZNW Navoi"
     },
     {
-        "city": "UZXO Khorezm"
+        "city": "UZXO Khorezm",
+        "code": "140080100"
     },
     {
         "city": "UZBU Bukhoro"
@@ -2262,7 +2461,8 @@
         "city": "KZ11 Akmola"
     },
     {
-        "city": "KZ15 Aktobe"
+        "city": "KZ15 Aktobe",
+        "code": "130120100"
     },
     {
         "city": "KZ19 Almaty"
@@ -2272,22 +2472,26 @@
         "code": "130600100"
     },
     {
-        "city": "KZ23 Atyrau"
+        "city": "KZ23 Atyrau",
+        "code": "130260100"
     },
     {
         "city": "KZ10 Abai"
     },
     {
-        "city": "KZ31 Jambyl"
+        "city": "KZ31 Jambyl",
+        "code": "130700100"
     },
     {
-        "city": "KZ62 Ulytau"
+        "city": "KZ62 Ulytau",
+        "code": "130240100"
     },
     {
         "city": "KZ39 Kostanay"
     },
     {
-        "city": "KZ43 Kyzylorda"
+        "city": "KZ43 Kyzylorda",
+        "code": "130620100"
     },
     {
         "city": "KZ47 Mangystau"
@@ -2299,19 +2503,23 @@
         "city": "KZ71 Astana"
     },
     {
-        "city": "KZ55 Pavlodar"
+        "city": "KZ55 Pavlodar",
+        "code": "130330100"
     },
     {
-        "city": "KZ79 Shymkent (city)"
+        "city": "KZ79 Shymkent (city)",
+        "code": "130680100"
     },
     {
         "city": "KZ61 Turkestan"
     },
     {
-        "city": "KZ27 West Kazakhstan"
+        "city": "KZ27 West Kazakhstan",
+        "code": "130050100"
     },
     {
-        "city": "KZ35 Karaganda"
+        "city": "KZ35 Karaganda",
+        "code": "130170100"
     },
     {
         "city": "KZ33 Jetisu"
