@@ -2386,7 +2386,8 @@
         "code": "144060100"
     },
     {
-        "city": "TMD Daşoguz Region"
+        "city": "TMD Daşoguz Region",
+        "code": "140070100"
     },
     {
         "city": "TML Lebap Region"
@@ -2395,10 +2396,12 @@
         "city": "TMM Mary Region"
     },
     {
-        "city": "TMA Ahal Region"
+        "city": "TMA Ahal Region",
+        "code": "140300100"
     },
     {
-        "city": "TMB Balkan Region"
+        "city": "TMB Balkan Region",
+        "code": "140100100"
     },
     {
         "city": "TMS Ashgabat",
