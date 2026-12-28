@@ -56,6 +56,10 @@ for (const codeArrElement of codeArr) {
 			} else {
 				console.assert([2, 3, 4].includes(levelArr.length), '[2, 3, 4].includes(levelArr.length)'); // Could be [ '老挝', '万象（Vientiane）' ], [ '全国', '上海', '城区' ] or [ '全国', '台湾', '台北', '城区' ]
 			}
+			const c7dtime = await page.$eval('.c7d [id^="fc_24h_"]', element => element.value); // Could be fc_24h_internal_update_time or fc_24h_external_update_time
+			console.assert(c7dtime.length === 10, 'c7dtime.length === 10', c7dtime);
+			let c7ddate = new Date(`${c7dtime.substring(0, 4)}-${c7dtime.substring(4, 6)}-${c7dtime.substring(6, 8)} ${c7dtime.substring(8, 10)}:00:00`);
+			console.assert(c7ddate.toLocaleDateString('en-CA') === (new Date()).toLocaleDateString('en-CA'), city, c7dtime);
 			const c7dul = await page.$('.c7d ul');
 			if (await c7dul.isHidden()) {
 				console.assert(parent === '株洲' && city === '渌口', `c7dul.isHidden() returned true for ${city}`); // The page for county-level city 渌口, http://www.weather.com.cn/weather/101250310.shtml, does not contain 7-day weather forecast, so c7dul is hidden.
@@ -95,14 +99,13 @@ for (const codeArrElement of codeArr) {
 					}[li.classList[2]],
 				};
 			}));
-			const date = new Date();
 			forecast.forEach((f, i) => {
-				console.assert(f.date === `${date.getDate()}日`, city, f.date);
-				f.date = date.toLocaleDateString('en-CA', { year: 'numeric', month: '2-digit', day: '2-digit'});
-				const weekday = `周${['日', '一', '二', '三', '四', '五', '六'][date.getDay()]}`;
+				console.assert(f.date === `${c7ddate.getDate()}日`, city, f.date);
+				f.date = c7ddate.toLocaleDateString('en-CA', { year: 'numeric', month: '2-digit', day: '2-digit'});
+				const weekday = `周${['日', '一', '二', '三', '四', '五', '六'][c7ddate.getDay()]}`;
 				console.assert(f.weekday === i < 3 ? ['今天', '明天', '后天'][i] : weekday);
 				f.weekday = weekday;
-				date.setDate(date.getDate() + 1);
+				c7ddate.setDate(c7ddate.getDate() + 1);
 				f.uncomfortable = util.isUncomfortable(f);
 			});
 			forecastArr.push({ city: `${parent ?? ''}${city}`, level: levelArr.join('>'), forecast });
